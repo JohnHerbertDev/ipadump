@@ -10,6 +10,326 @@
     "headerURL": "https://raw.githubusercontent.com/JohnHerbertDev/ipadump/refs/heads/main/scrapedIcons/Essential_Repo_Banner.png",
     "apps": [
         {
+            "name": "StikDebug",
+            "bundleIdentifier": "com.stik.stikdebug",
+            "marketplaceID": "",
+            "developerName": "StephenDev0",
+            "subtitle": "An on-device debugger/JIT enabler for iOS versions 17.4+, powered by idevice.",
+            "localizedDescription": "Features  \n- On-device debugging/Just-In-Time (JIT) compilation for supported apps via [`idevice`](https://github.com/jkcoxson/idevice).  \n- No special VPN/Network Extension entitlements required.  \n- Native UI for managing debugging/JIT-enabling.  \n- No data collection\u2014ensuring full privacy. ",
+            "iconURL": "https://raw.githubusercontent.com/StephenDev0/StikDebug/refs/heads/main/assets/StikJIT.png",
+            "tintColor": "#007aff",
+            "category": "developer",
+            "screenshots": [
+                "https://stikdebug.xyz/assets/source/home.png",
+                "https://stikdebug.xyz/assets/source/scripts.png",
+                "https://stikdebug.xyz/assets/source/settings.png"
+            ],
+            "versions": [
+                {
+                    "version": "2.3.7",
+                    "date": "2026-01-09T19:27:57Z",
+                    "localizedDescription": "- Amethyst and MeloNX Universal Script Support\r\n- LocalDevVPN links and warnings",
+                    "downloadURL": "https://github.com/StephenDev0/StikDebug/releases/download/2.3.7/StikDebug-2.3.7.ipa",
+                    "size": 12048589,
+                    "buildVersion": null,
+                    "minOSVersion": null
+                },
+                {
+                    "version": "2.3.6",
+                    "date": "2025-12-18T02:30:53Z",
+                    "localizedDescription": "This release works with LocalDevVPN",
+                    "downloadURL": "https://github.com/StephenDev0/StikDebug/releases/download/2.3.6/StikDebug-2.3.6.ipa",
+                    "size": 11996559,
+                    "buildVersion": null,
+                    "minOSVersion": null
+                },
+                {
+                    "version": "3.0.0",
+                    "date": "2026-02-25T21:26:35Z",
+                    "localizedDescription": "## What's New in 3.0.0\r\n\r\n> [!WARNING]\r\n> **Known Issue:** This update does not fix the iOS 26.4 issue that most users are currently experiencing. If you are having trouble on that specific version, this update will not resolve them.\r\n\r\n### New Features & Enhancements\r\n* **Interface Rework:** Simplified the UI with iOS 26 in mind and introduced a brand new Tools view. ([#328](https://github.com/StephenDev0/StikDebug/pull/328) by @StephenDev0)\r\n* **Background Support:** Added background audio and location persistence capabilities. ([#328](https://github.com/StephenDev0/StikDebug/pull/328) by @StephenDev0)\r\n* **App Expiry Tab:** Turned the Profiles tab into the new App Expiry tab. ([16f6615](https://github.com/StephenDev0/StikDebug/commit/16f6615e66627d0e4cba905f511db3de0193246d) by @hugeBlack)\r\n\r\n### Under the Hood\r\n* **Massive Codebase Cleanup:** Completed a semi-rewrite, removing approximately 10,000 lines of dead code, unused views, themes, feature flags, and placeholders. ([#328](https://github.com/StephenDev0/StikDebug/pull/328) by @StephenDev0)\r\n* **Improved `idevice` Handling:** Significantly improved the handling of JIT, mounts, profiles, and heartbeats, alongside better script organization and execution flow. ([#328](https://github.com/StephenDev0/StikDebug/pull/328) by @StephenDev0)\r\n* **Repository Improvements:** Updated the README, GitHub templates, and the CI workflow. ([#328](https://github.com/StephenDev0/StikDebug/pull/328) by @StephenDev0)\r\n\r\n### Deprecations & Removals\r\n* **Minitool Removal:** Removed the minitool utility as it is outdated and no longer useful. ([e9d9f35](https://github.com/StephenDev0/StikDebug/commit/e9d9f3578eb5558a18823559b0dabca0b501506d) by @hugeBlack)\r\n\r\n---\r\n**Full Changelog**: [2.3.7...3.0.0](https://github.com/StephenDev0/StikDebug/compare/2.3.7...3.0.0)",
+                    "downloadURL": "https://github.com/StephenDev0/StikDebug/releases/download/3.0.0/StikDebug-3.0.0.ipa",
+                    "size": 10456365
+                },
+                {
+                    "version": "3.0.1",
+                    "date": "2026-03-08T18:56:53Z",
+                    "localizedDescription": "The update is pretty cool. I\u2019ll update the release notes later.",
+                    "downloadURL": "https://github.com/StephenDev0/StikDebug/releases/download/3.0.1/StikDebug-3.0.1.ipa",
+                    "size": 10461243
+                },
+                {
+                    "version": "3.1.0",
+                    "date": "2026-03-30T17:53:28Z",
+                    "localizedDescription": "## What's Changed\r\n\r\n* Added support for iOS 26.4. A new pairing file must be created using [idevice pair](https://github.com/jkcoxson/idevice_pair/releases/latest)\r\n* Replaced the lockdown implementation with rppairing by @jkcoxson in #354\r\n* Fixed the port used for `location_simulation` via rppairing by @jkcoxson in #355\r\n* Added support for freezing and resuming processes\r\n* Improved location simulation stability and added route simulation based on local speed limits\r\n* Rewrote parts of the app in Swift and improved overall stability by @StephenDev0 in #358\r\n\r\n## Known Issues\r\n\r\n* DDI mounting is currently not working. This is planned to be fixed in the next update. As a workaround, you can use [idevice pair](https://github.com/jkcoxson/idevice_pair/releases/latest) to mount the DDI.\r\n\r\n**Full Changelog**: https://github.com/StephenDev0/StikDebug/compare/3.0.1...3.1.0",
+                    "downloadURL": "https://github.com/StephenDev0/StikDebug/releases/download/3.1.0/StikDebug-3.1.0.ipa",
+                    "size": 10889554
+                },
+                {
+                    "version": "3.1.1",
+                    "date": "2026-04-04T03:30:18Z",
+                    "localizedDescription": "## Changes\r\n\r\n- Updated the universal script\r\n- Added support for mounting the DDI over RSD",
+                    "downloadURL": "https://github.com/StephenDev0/StikDebug/releases/download/3.1.1/StikDebug-3.1.1.ipa",
+                    "size": 10973374
+                },
+                {
+                    "version": "3.1.2",
+                    "date": "2026-04-12T06:41:17Z",
+                    "localizedDescription": "Improved iOS 26/TXM JIT reliability.\r\n\r\n**Full Changelog**: https://github.com/StephenDev0/StikDebug/compare/3.1.1...3.1.2",
+                    "downloadURL": "https://github.com/StephenDev0/StikDebug/releases/download/3.1.2/StikDebug-3.1.2.ipa",
+                    "size": 10974298
+                },
+                {
+                    "version": "3.1.3",
+                    "date": "2026-05-18T14:50:17Z",
+                    "localizedDescription": "Includes performance improvements, bug fixes, quality of life improvements, a new news tab, and more.\r\n\r\n**Full Changelog**: https://github.com/StephenDev0/StikDebug/compare/3.1.2...3.1.3",
+                    "downloadURL": "https://github.com/StephenDev0/StikDebug/releases/download/3.1.3/StikDebug-3.1.3.ipa",
+                    "size": 11125407
+                },
+                {
+                    "version": "3.1.4",
+                    "date": "2026-06-01T01:12:08Z",
+                    "localizedDescription": "Fixed issues with TXM detection and fixed a few other weird issues.\r\n\r\n**Full Changelog**: https://github.com/StephenDev0/StikDebug/compare/3.1.3...3.1.4",
+                    "downloadURL": "https://github.com/StephenDev0/StikDebug/releases/download/3.1.4/StikDebug-3.1.4.ipa",
+                    "size": 11028217
+                },
+                {
+                    "version": "3.1.5",
+                    "date": "2026-06-01T11:32:37Z",
+                    "localizedDescription": "Fixed a bug that prevented the location simulator from starting.\r\n\r\n**Full Changelog**: https://github.com/StephenDev0/StikDebug/compare/3.1.4...3.1.5",
+                    "downloadURL": "https://github.com/StephenDev0/StikDebug/releases/download/3.1.5/StikDebug-3.1.5.ipa",
+                    "size": 11027579
+                },
+                {
+                    "version": "3.1.6",
+                    "date": "2026-06-17T04:07:42Z",
+                    "localizedDescription": "Fixes TXM checks for devices with A13/A14/M1 chips on iOS 27. Apps you want to enable JIT for require their own patches to work on those versions as well.",
+                    "downloadURL": "https://github.com/StephenDev0/StikDebug/releases/download/3.1.6/StikDebug-3.1.6.ipa",
+                    "size": 11028710
+                },
+                {
+                    "version": "3.1.7",
+                    "date": "2026-07-26T00:25:37Z",
+                    "localizedDescription": "Remove old screenshot scripts, rename UTM-Dolphin.js to legacy.js, fixes for the `script-name` query of the url scheme.",
+                    "downloadURL": "https://github.com/StephenDev0/StikDebug/releases/download/3.1.7/StikDebug-3.1.7.ipa",
+                    "size": 12815045
+                },
+                {
+                    "version": "3.1.8",
+                    "date": "2026-07-31T15:01:19Z",
+                    "localizedDescription": "Fix pairing file import, improve bounce-back reliability",
+                    "downloadURL": "https://github.com/StephenDev0/StikDebug/releases/download/3.1.8/StikDebug-3.1.8.ipa",
+                    "size": 12818500
+                },
+                {
+                    "version": "3.1.9",
+                    "date": "2026-08-01T20:09:58Z",
+                    "localizedDescription": "Attempted another fix for pairing files.\r\nRenamed `rp_pairing_file.plist` back to `pairingFile.plist`.\r\n\r\n**Full Changelog**: https://github.com/StephenDev0/StikDebug/compare/3.1.8...3.1.9",
+                    "downloadURL": "https://github.com/StephenDev0/StikDebug/releases/download/3.1.9/StikDebug-3.1.9.ipa",
+                    "size": 12822956
+                },
+                {
+                    "version": "3.1.10",
+                    "date": "2026-08-27T04:07:04Z",
+                    "localizedDescription": "**Full Changelog**: https://github.com/StikDebug/StikDebug/compare/3.1.9...3.1.10",
+                    "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.1.10/StikDebug-3.1.10.ipa",
+                    "size": 12824047
+                },
+                {
+                    "version": "3.1.11",
+                    "date": "2026-09-23T23:25:55Z",
+                    "localizedDescription": "Transitions to mounting the DDI via cryptex, should fix issues with the iPhone 18 Pro series.\n\n## What's Changed\n* Add Malloc Debugging by @Leviidev in https://github.com/StikDebug/StikDebug/pull/460\n\n## New Contributors\n* @Leviidev made their first contribution in https://github.com/StikDebug/StikDebug/pull/460\n\n**Full Changelog**: https://github.com/StikDebug/StikDebug/compare/3.1.10...3.1.11",
+                    "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.1.11/StikDebug-3.1.11.ipa",
+                    "size": 13515131
+                },
+                {
+                    "version": "3.1.12",
+                    "date": "2026-09-27T20:57:00Z",
+                    "localizedDescription": "Should fix issues with DDI for iOS versions below 26.4.\r\nAlso, lots of fixes and improvements for TXM scripts, location simulation, and keep-alives.\r\n\r\n**Full Changelog**: https://github.com/StikDebug/StikDebug/compare/3.1.11...3.1.12",
+                    "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.1.12/StikDebug-3.1.12.ipa",
+                    "size": 13544301
+                },
+                {
+                    "version": "3.1.13",
+                    "date": "2026-09-28T14:29:59Z",
+                    "localizedDescription": "Fix MeloCaf\u00e9 auto assign\n\n**Full Changelog**: https://github.com/StikDebug/StikDebug/compare/3.1.12...3.1.13",
+                    "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.1.13/StikDebug-3.1.13.ipa",
+                    "size": 13544310
+                },
+                {
+                    "version": "3.1.14",
+                    "date": "2026-10-12T03:13:42Z",
+                    "localizedDescription": "Add Husk support\n\n**Full Changelog**: https://github.com/StikDebug/StikDebug/compare/3.1.13...3.1.14",
+                    "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.1.14/StikDebug-3.1.14.ipa",
+                    "size": 13544340
+                },
+                {
+                    "version": "3.1.15",
+                    "date": "2026-10-15T14:31:50Z",
+                    "localizedDescription": "**Full Changelog**: https://github.com/StikDebug/StikDebug/compare/3.1.14...3.1.15\r\nAttempt to fix ServiceNotFound errors, add debugging",
+                    "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.1.15/StikDebug-3.1.15.ipa",
+                    "size": 13543234
+                },
+                {
+                    "version": "3.2.0",
+                    "date": "2026-10-30T03:02:00Z",
+                    "localizedDescription": "## What's Changed\r\n* Adds on-device pairing file creation and management for the local device, as well as external devices (Apple TV included)\r\n* Error cleanup\r\n* Fixes some connection issues\r\n* Prevent stale legacy pairing files overriding fresh imports by @mvanhorn in https://github.com/StikDebug/StikDebug/pull/479\r\n* Revert \"Prevent stale legacy pairing files overriding fresh imports\" by @CelloSerenity in https://github.com/StikDebug/StikDebug/pull/486\r\n* fix: release the route when playback finishes so a new spot can be set by @OpenUmar in https://github.com/StikDebug/StikDebug/pull/490\r\n* more prob\r\n\r\n## New Contributors\r\n* @mvanhorn made their first contribution in https://github.com/StikDebug/StikDebug/pull/479\r\n* @OpenUmar made their first contribution in https://github.com/StikDebug/StikDebug/pull/490\r\n\r\n**Full Changelog**: https://github.com/StikDebug/StikDebug/compare/3.1.15...3.2.0",
+                    "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.2.0/StikDebug-3.2.0.ipa",
+                    "size": 16818331
+                },
+                {
+                    "version": "3.2.1",
+                    "date": "2026-11-07T05:15:03Z",
+                    "localizedDescription": "- More error cleanup\r\n- Chinese (Simplified) localization\r\n- Kill processes via name via url scheme\r\n- FYI- StikDebug now requires Xcode 27+\n\n## What's Changed\n* Added Chinese localization by @jlj1102 in https://github.com/StikDebug/StikDebug/pull/494\n\n## New Contributors\n* @jlj1102 made their first contribution in https://github.com/StikDebug/StikDebug/pull/494\n\n**Full Changelog**: https://github.com/StikDebug/StikDebug/compare/3.2.0...3.2.1",
+                    "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.2.1/StikDebug-3.2.1.ipa",
+                    "size": 16924629
+                },
+                {
+                    "version": "3.2.2",
+                    "date": "2026-11-08T22:05:57Z",
+                    "localizedDescription": "- Fix Utsuro, Henge, and \"MeloCafe\"\n\n**Full Changelog**: https://github.com/StikDebug/StikDebug/compare/3.2.1...3.2.2",
+                    "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.2.2/StikDebug-3.2.2.ipa",
+                    "size": 16924687
+                },
+                {
+                    "version": "3.3.0",
+                    "date": "2026-12-10T01:26:49Z",
+                    "localizedDescription": "- Migrate off LocalDevVPN\r\n- Location simulation and route screen overhaul.\r\n- LiVe AcTiViTiEs! Try a new route simulation then leave the app! (Doesn't work in LC) This was really fun to make lol.\r\n\r\n**Full Changelog**: https://github.com/StikDebug/StikDebug/compare/3.2.2...3.3.0",
+                    "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.3.0/StikDebug-3.3.0.ipa",
+                    "size": 17353262
+                },
+                {
+                    "version": "3.4.0",
+                    "date": "2026-12-16T06:07:23Z",
+                    "localizedDescription": "* Yet another loopback VPN migration\r\n* Proper Apple TV support\r\n* Misc fixes, including #507\r\n\r\n## What's Changed\r\n* feat: add Swipterm to supported apps by @nekohasekai in https://github.com/StikDebug/StikDebug/pull/505\r\n\r\n## New Contributors\r\n* @nekohasekai made their first contribution in https://github.com/StikDebug/StikDebug/pull/505\r\n\r\n**Full Changelog**: https://github.com/StikDebug/StikDebug/compare/3.3.0...3.4.0",
+                    "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.4.0/StikDebug-3.4.0.ipa",
+                    "size": 17399661
+                }
+            ],
+            "appPermissions": {
+                "entitlements": [],
+                "privacy": {}
+            },
+            "patreon": {}
+        },
+        {
+            "name": "NebuloIPTV",
+            "bundleIdentifier": "personal.Nebulo",
+            "marketplaceID": "",
+            "developerName": "mongoosemonke504",
+            "subtitle": "Constant releases of my clean IPTV app with a built in sports score center",
+            "localizedDescription": "A modern, high-performance IPTV player built for iOS using SwiftUI, AVKit, and Combine.\n\n\u2728 Features\nUniversal Login Support:\nXtream Codes API: Standard login for most providers.\nM3U / M3U8 Playlists: Powerful parser for local or remote playlist files.\nStalker Portal: Support for MAG-style portal links.\n\ud83c\udfc0 Intelligent Sports Center:\nReal-Time Scores: Integration with ESPN API for live scores.\nSmart Search: Fuzzy matching logic automatically finds the best stream for a specific game (prioritizing 60fps/FHD streams).\nMulti-League Support: NBA, NFL, MLB, NHL, Premier League, UCL, Europa League, Ligue 1, and more.\n\ud83c\udfa8 Nebula UI Engine:\nCustom, interactive animated background using SwiftUI `Canvas`.\nGlassmorphic design with adaptable layouts (Sidebar for iPad/Landscape, Standard for iPhone).\nFully customizable colors and animation speeds.\n\u26a1\ufe0f Advanced Player:\nPicture-in-Picture (PiP): Multitask while watching.\nAirPlay 2: Cast directly to Apple TV or compatible smart TVs.\nQuality Detection: Auto-tags streams as SD, HD, or 4K based on resolution.",
+            "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ee/00/af/ee00af75-4d23-3465-95e3-a4ea787abfe7/Placeholder.mill/400x400bb-75.webp",
+            "tintColor": "#007aff",
+            "category": "utilities",
+            "screenshots": [
+                "https://private-user-images.githubusercontent.com/249367002/531021449-89d2b1bf-bab3-463f-afa5-8cb366582626.PNG?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Njg0NDY1ODEsIm5iZiI6MTc2ODQ0NjI4MSwicGF0aCI6Ii8yNDkzNjcwMDIvNTMxMDIxNDQ5LTg5ZDJiMWJmLWJhYjMtNDYzZi1hZmE1LThjYjM2NjU4MjYyNi5QTkc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYwMTE1JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MDExNVQwMzA0NDFaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT05OGZhNmI2ODUyYjc3ZTc3Y2YxYjQ4YTA3YWJkNTVhY2M4MmQ5NTVjOTg3NzBjMDBjNTZkMzE4MmEzY2ExM2M0JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.tYhDxlAZVxzBgjD2ZL6CMrTWArWeJvUrgMmBCwklNDA",
+                "https://private-user-images.githubusercontent.com/249367002/531021848-f4b1c02b-603f-4111-81a3-2b114199d306.PNG?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Njg0NDY1ODEsIm5iZiI6MTc2ODQ0NjI4MSwicGF0aCI6Ii8yNDkzNjcwMDIvNTMxMDIxODQ4LWY0YjFjMDJiLTYwM2YtNDExMS04MWEzLTJiMTE0MTk5ZDMwNi5QTkc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYwMTE1JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MDExNVQwMzA0NDFaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT02NDU2MDQ1N2NhNGQzNDRjMzgzOWMzNGZjMzhjZGEwNjdlMDY0MDljZTA3MmRiYzExY2QzNWNmMGNhNDVjYzQ4JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.4FHqvSE5fvXySbitrQmhOV4QuJ4XWhP9gMgkYBhuvFY",
+                "https://private-user-images.githubusercontent.com/249367002/531022014-290e074a-debe-4875-85c9-06310eceeb04.PNG?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Njg0NDY1ODEsIm5iZiI6MTc2ODQ0NjI4MSwicGF0aCI6Ii8yNDkzNjcwMDIvNTMxMDIyMDE0LTI5MGUwNzRhLWRlYmUtNDg3NS04NWM5LTA2MzEwZWNlZWIwNC5QTkc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYwMTE1JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MDExNVQwMzA0NDFaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1lMWIyNDZjNTIwODFiMDY0Yzk5MDdiNTE0NGIxZGI1MGY2MzhlYzk4YzNmNWIxN2ExNDMwNjIyNjE3MDQ2NmY1JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.fEASoJFAZKAcSfL-T8-Quq58Ssaj9CcJIDJf3gSt0XE",
+                {
+                    "imageURL": "https://private-user-images.githubusercontent.com/249367002/531021614-33214bb6-b0e4-4adf-871d-5bb79a37e6ce.PNG?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Njg0NDY1ODEsIm5iZiI6MTc2ODQ0NjI4MSwicGF0aCI6Ii8yNDkzNjcwMDIvNTMxMDIxNjE0LTMzMjE0YmI2LWIwZTQtNGFkZi04NzFkLTViYjc5YTM3ZTZjZS5QTkc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYwMTE1JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MDExNVQwMzA0NDFaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1jZWFmNDM0NmQ1ZTBkMjEzNjQyYmQ4NjFlMjBlYTk3NGU1ZmM5NDdkODk1MGU1Nzg0YmFjNmZhZjllZDEwM2JjJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.MtwTsIJeDuU1zTfGcTufJWbT3TDoV_N3uBeWj8CRXco",
+                    "width": 2622,
+                    "height": 1206
+                },
+                {
+                    "imageURL": "https://private-user-images.githubusercontent.com/249367002/531021614-33214bb6-b0e4-4adf-871d-5bb79a37e6ce.PNG?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Njg0NDY1ODEsIm5iZiI6MTc2ODQ0NjI4MSwicGF0aCI6Ii8yNDkzNjcwMDIvNTMxMDIxNjE0LTMzMjE0YmI2LWIwZTQtNGFkZi04NzFkLTViYjc5YTM3ZTZjZS5QTkc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYwMTE1JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MDExNVQwMzA0NDFaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1jZWFmNDM0NmQ1ZTBkMjEzNjQyYmQ4NjFlMjBlYTk3NGU1ZmM5NDdkODk1MGU1Nzg0YmFjNmZhZjllZDEwM2JjJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.MtwTsIJeDuU1zTfGcTufJWbT3TDoV_N3uBeWj8CRXco",
+                    "width": 2622,
+                    "height": 1206
+                },
+                {
+                    "imageURL": "https://private-user-images.githubusercontent.com/249367002/531021614-33214bb6-b0e4-4adf-871d-5bb79a37e6ce.PNG?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Njg0NDY1ODEsIm5iZiI6MTc2ODQ0NjI4MSwicGF0aCI6Ii8yNDkzNjcwMDIvNTMxMDIxNjE0LTMzMjE0YmI2LWIwZTQtNGFkZi04NzFkLTViYjc5YTM3ZTZjZS5QTkc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYwMTE1JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MDExNVQwMzA0NDFaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1jZWFmNDM0NmQ1ZTBkMjEzNjQyYmQ4NjFlMjBlYTk3NGU1ZmM5NDdkODk1MGU1Nzg0YmFjNmZhZjllZDEwM2JjJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.MtwTsIJeDuU1zTfGcTufJWbT3TDoV_N3uBeWj8CRXco",
+                    "width": 2622,
+                    "height": 1206
+                }
+            ],
+            "versions": [
+                {
+                    "version": "V2.2",
+                    "date": "2026-01-14T05:40:01Z",
+                    "localizedDescription": "What's New in V2.4\r\n\r\n   * Redesigned Dashboard: A completely new home screen with Quick Access cards\r\n     for Favorites, Sports, and Recordings.\r\n   * Multi-Playlist & EPG Support: Log into multiple accounts and add custom\r\n     external EPG links to run simultaneously.\r\n   * Stream Recording: Built-in support to record live content and manage your\r\n     library directly in the app.\r\n   * Advanced Sports Logic: Improved smart-search logic to automatically match\r\n     games to the best available streams in the Sports section.\r\n   * Optimized Playback: Faster channel switching and smoother streaming\r\n     performance using updated VLC and KSPlayer engines.\r\n   * UI Customization: Fully adjustable button transparency and color settings,\r\n     plus custom nebula background effects.\r\n   * Captions: Added support for subtitles and closed captions on compatible\r\n     streams.\r\n   * In-App Updates: Check for and install the latest versions of Nebulo\r\n     directly from the settings menu.\r\n   * Performance: Extensive code cleanup and bug fixes for a faster, more stable\r\n     experience.\r\n",
+                    "downloadURL": "https://github.com/mongoosemonke504/NebuloIPTV/releases/download/V2.2/Nebulo_V2.2.14.ipa",
+                    "size": 56228678,
+                    "buildVersion": null,
+                    "minOSVersion": null
+                },
+                {
+                    "version": "V2.1",
+                    "date": "2025-12-31T05:29:04Z",
+                    "localizedDescription": "**Hot Fix**\r\n\r\nAfter my post to reddit I received a lot of useful feedback that I thought I would go ahead and implement. The following changes are below: \r\n\r\n**Stalker/MAC under construction it doesn't work right now**\r\n\r\n- New settings UI\r\n- Buttons to go forward or backward one channel\r\n\r\n- **Support for multiple playlists**\r\n\r\n- **Support for multiple EPGs**\r\n\r\n- Sort of in app updates. I can't really without a $99 a year dev account so right now it checks if you are up to date and if your not it will send you to the latest release tab in GitHub\r\n\r\n- **Completely revamped the speed of the player so channels will load much faster now closer to other apps like Smarters IPTV**\r\n\r\n- Slight refresh to the multi view section so channels don't reload every time a new channel is added.\r\n\r\n- mini player doesn't reload every time it is activated same for when the user goes back to full screen.",
+                    "downloadURL": "https://github.com/mongoosemonke504/NebuloIPTV/releases/download/V2.1/Nebulo_V2.1.8.ipa",
+                    "size": 5347319,
+                    "buildVersion": null,
+                    "minOSVersion": null
+                },
+                {
+                    "version": "V2.0",
+                    "date": "2025-12-30T06:07:00Z",
+                    "localizedDescription": "  \ud83d\ude80 Nebulo V2.0 - The Ultimate iOS IPTV Experience\r\n\r\n  Nebulo V2.0 is here! This is a complete rewrite and a massive leap forward,\r\n  bringing desktop-class features to your iPhone and iPad. With a stunning\r\n  glassmorphism UI, Multi-View support, and a dedicated Sports Center, Nebulo\r\n  defines how IPTV should look and feel on iOS.\r\n\r\n  \u2728 New Features\r\n\r\n  \ud83d\udcfa Multi-View Mode\r\n  Watch up to 4 streams simultaneously! Perfect for sports days or tracking\r\n  multiple news channels.\r\n   - Grid layout for 2x2 viewing.\r\n   - Seamlessly add channels from the player or context menus.\r\n   - Audio focus switching with a simple tap.\r\n\r\n  \u23ef\ufe0f All-New Custom Video Player\r\n  Built on top of AVKit for maximum performance and battery efficiency.\r\n   - Smart Picture-in-Picture (PiP): Now with refined logic\u2014PiP only activates\r\n     when you want it and automatically dismisses when you switch streams.\r\n   - Quick Switcher: Swipe up to surf channels without leaving the stream.\r\n   - Quality Indicators: Auto-detects 4K, 1080p, 720p, and SD streams.\r\n   - Mini Player: Keep watching in-app while browsing the guide.\r\n\r\n  \u26bd Sports Center & Smart EPG\r\n   - Sports Hub: A dedicated view to find live events quickly.\r\n   - Dynamic EPG: Live program updates with a \"Dynamic Island\" style loading\r\n     indicator.\r\n   - Smart Search: Find channels, categories, and current programs instantly.\r\n\r\n  \ud83c\udfa8 Stunning UI/UX\r\n   - Nebula Backgrounds: Dynamic, colorful backgrounds that breathe with the\r\n     app.\r\n   - Adaptive Layouts: Optimized interfaces for both iPhone (Standard) and iPad\r\n     (Sidebar/Landscape).\r\n   - Glassmorphism: Modern, translucent aesthetics throughout the app.\r\n\r\n  \ud83d\udee0 Under the Hood\r\n   - Performance: Significant optimizations in stream loading and memory\r\n     management.\r\n   - Stability: Fixed issues with background audio and stream switching.\r\n   - Stack: 100% SwiftUI & Combine.\r\n\r\n\r\n  Note: Requires a valid Xtream Codes, m3u, or stalker portal this is just an app it does not provide any of this.\r\n\r\n  ---\r\n\r\n  \u2764\ufe0f Support the Project\r\n\r\n  Nebulo is free and open-source. If you enjoy using it, consider buying me a\r\n  coffee!\r\n\r\n  <a href=\"https://buymeacoffee.com/mongoosemonke\">\r\n    <img\r\n  src=\"https://camo.githubusercontent.com/2103f6f19430c25368a3350117da5b736b008d\r\n  776858e772b226e642398555e0/68747470733a2f2f63646e2e6275796d6561636f666665652e6\r\n  36f6d2f627574746f6e732f76322f64656661756c742d79656c6c6f772e706e67\" alt=\"Buy Me\r\n  A Coffee\" width=\"160\">\r\n  </a>\r\n\r\n  ---\r\n\r\n  Found a bug? Open an issue!",
+                    "downloadURL": "https://github.com/mongoosemonke504/NebuloIPTV/releases/download/V2.0/NebuloV2.0.3.ipa",
+                    "size": 5238365,
+                    "buildVersion": null,
+                    "minOSVersion": null
+                },
+                {
+                    "version": "V1.1",
+                    "date": "2025-12-16T22:37:47Z",
+                    "localizedDescription": "This update brings a major new login method, significant video player upgrades, multiview, and highly requested UI fixes.\r\n\r\nNew Features\r\n * MAC Address / Stalker Portal Support: You can now login using a Portal URL and MAC Address (00:1A:79...). The app handles the handshake automatically.\r\n * Picture-in-Picture (PiP): Added a PiP toggle to the video player overlay. Watch your streams while using other apps!\r\n * Seek Controls: Added -10s and +10s buttons to the player overlay.\r\n * \"Jump to Live\" Button: The new LIVE indicator is now interactive. If you are behind, tap it to jump instantly to the latest point in the stream.\r\n *  Multiview: Added a multi-view section to watch up to 4 streams at the same time\r\n\r\nImprovements\r\n * Smart Search Fallback: If a specific game isn't found in Sports Center, the app now automatically searches for the broadcasting network (e.g., \"ESPN\") instead of showing zero results.\r\n * Sidebar Organization: Reordered sidebar items for better access: Recently Watched \u2192 Favorites \u2192 Sports Center \u2192 Multi-View \u2192 All Channels.\r\n * Update Logic: Added a \"Don't Ask Again\" option to the update alert to mute notifications for a specific version.\r\n * Login UI: Redesigned the login picker to support two lines of text, preventing cutoff on smaller screens.\r\n * More soccer leagues: Added more soccer leagues in the sports center section (Ligue 1, Serie A, Liga MX, and more)\r\n \r\nBug Fixes\r\n * Fixed Video Freezing: Completely rewrote the buffer logic to prevent the player from getting stuck on the first frame or freezing indefinitely during network stalls.\r\n * Fixed Multi-View Cropping: Streams in multi-view mode now show the full video picture instead of zooming in and cropping the edges.\r\n * Fixed Text Cutoff: Login instructions and titles now auto-shrink to fit any screen size without being cut off.\r\n \r\nHow to Install:\r\nDownload the .ipa file below and install via SideStore, AltStore, or TrollStore.\r\n",
+                    "downloadURL": "https://github.com/mongoosemonke504/NebuloIPTV/releases/download/V1.1/Nebulo.V1.1.ipa",
+                    "size": 2336382,
+                    "buildVersion": null,
+                    "minOSVersion": null
+                },
+                {
+                    "version": "Release",
+                    "date": "2025-12-12T22:35:17Z",
+                    "localizedDescription": "First iteration of my IPTV app",
+                    "downloadURL": "https://github.com/mongoosemonke504/NebuloIPTV/releases/download/Release/Nebulo.ipa",
+                    "size": 2257619,
+                    "buildVersion": null,
+                    "minOSVersion": null
+                },
+                {
+                    "version": "V2.3",
+                    "date": "2026-02-01T23:41:23Z",
+                    "localizedDescription": "### **What's New in V2.3?**\r\n\r\n### **Major Improvements**\r\n- **Expanded Sports Section:** New categories for soccer and more sports added\r\n       - Settings to customize sports tabs, press and hold on a game for more options, language and resolution tags added, improved the searching for game.\r\n\r\n- **Stronger recording abilities:** The user can now record in the background when the phone is off, can now watch another stream while one is recording, recording will start again if app is force quit, replaced the recording function with one that can fill in any gaps leading to a much more stable experience.\r\n\r\n- **Fixed KSPlayer bug:** KSPlayer is much more reliable now with some bug fixes.\r\n\r\n- **Increased Multi-view reliability:** Multi-view should now work smoother with bug fixed. Made the layout much cleaner and more optimized\r\n\r\n### **UI/UX Improvements**\r\n- **Significantly Quicker Startup:** After logging in for the first time, loading is much faster and the epg updates either manually or once every 24 hours.\r\n\r\n- **Smart Progress Bar:** Progress bar is accurate after the first time it loads.\r\n\r\n- **Settings Upgrades:** \r\n       - Added a \"System Up to Date\" confirmation for manual update checks.\r\n       - Consolidated EPG loading status into the main overlay.\r\n       - Added a \"System Up to Date\" confirmation for manual update checks.\r\n\r\n### **Bug Fixes and Stability**\r\n- **EPG Parsing:** EPG parsing is faster and more efficient.\r\n- **KSPlayer Stalling:** KSPlayer would stop working after 30 seconds but it is much more stable now\r\n- **Memory Optimization:** Fixed memory leaks in the recording manager that would mess things up and crash app.\r\n\r\n### **Under the Hood**\r\n- **Update Checker Connected to GitHub:** Checks github to see if any updates have been released.\r\n- **FFmpegKit:** Switched to a more stable and up to date version of FFmpegKit which helped to fix KSPlayer's stability issues.",
+                    "downloadURL": "https://github.com/mongoosemonke504/NebuloIPTV/releases/download/V2.3/Nebulo_V2.3.ipa",
+                    "size": 56279112
+                },
+                {
+                    "version": "V3.0.0",
+                    "date": "2026-09-28T14:29:27Z",
+                    "localizedDescription": "### **Nebulo is now Onside TV!**\nSame app, new name, and the biggest update so far.\n\n### **Read this before you install**\n- **You need iOS 26 or newer.** If your phone is on an older version, stay on Nebulo V2.3 for now.\n- **Onside TV installs as a new app next to Nebulo.** You'll have to log in again, and your favorites and settings from Nebulo won't carry over. Once you're set up you can delete Nebulo.\n- **There's just one IPA this time**, no backup version.\n\n### **What's New**\n- **New look:** Liquid Glass all through the app, a new home screen with big channel cards and a full screen hero at the top.\n- **Way bigger sports section:** Game cards with lineups, stats, momentum, shot maps, win probability and box scores, plus standings, team pages and schedules.\n- **Favorite teams:** Follow your teams, leagues, drivers and golfers and see their next game or live score on the home screen.\n- **Live Activities:** Follow the score from your Lock Screen and Dynamic Island.\n- **Smarter game search:** Tap a game and the app checks your TV guide for both teams around the start time, then plays the right channel or shows you the best matches.\n- **New search:** Live games, recently watched channels and your categories all in one place.\n- **Recordings:** Stop, delete or jump to the live channel right from the recordings section, and recordings now show their own guide info.\n- **Connection warning:** If your provider only gives you one connection, the app warns you before watching something else would cut off a recording.\n\n### **Fixes**\n- If your login is wrong the app now tells you, instead of dropping you on an empty home screen. The guide also loads right away the first time you log in.\n- Streams don't keep playing sound anymore after you close them and lock your phone.\n- Smoother scrolling and less heat.\n- Show pictures on the home screen only appear when they actually match the show.\n\n### **Under the Hood**\n- The code is open source now under the MIT license.\n- Update checks still come from GitHub, so you'll get a heads up in Settings when a new version is out.\n\nQuestions or bugs? Come say hi in the [Discord](https://discord.gg/msq2tcd5Rg) or [open an issue](https://github.com/mongoosemonke504/OnsideTV/issues).\n",
+                    "downloadURL": "https://github.com/mongoosemonke504/OnsideTV/releases/download/V3.0.0/OnsideTV_V3.0.0.ipa",
+                    "size": 51168260
+                },
+                {
+                    "version": "V3.1.0",
+                    "date": "2026-11-25T04:41:14Z",
+                    "localizedDescription": "### **Install it over your current version**\n- **Coming from Onside TV V3.0.0?** Sideload this one on top and keep your login, favorites and settings.\n- **Coming from Nebulo?** Onside TV installs as a new app, so you'll have to log in again.\n- **You need iOS 26 or newer.**\n\n### **What's New**\n- **Player pages:** Tap anyone in a team's squad to see their season, average rating, recent games and stats.\n- **App icons:** 12 new icons to pick from in Settings. The original is still there too.\n- **Picture in Picture for recordings:** It starts from where you are and picks up from the same spot when you go back to full screen. HEVC recordings open in the mini player instead.\n- **Tap the score in the player:** It opens the game card with the stats and lineups.\n- **Player of the match:** Gets crowned at full time, and big performances now get the ratings they deserve.\n- **Connection notice in Multi-View:** The app tells you if you're opening more streams than your provider allows.\n\n### **Better Streaming**\n- **Picture in Picture on live channels:** Opens with one press and buffers a lot less. It can run up to about 30 seconds behind live, since that's what keeps it smooth.\n- **Multi-View:** Bigger buffers, streams start one after another, and a stream that dies reconnects by itself. You still need a provider that allows as many connections as you want streams.\n- **No more reloading:** Healthy streams don't get reloaded every 30 seconds anymore.\n\n### **Fixes**\n- Tapping a game only plays a channel that's really showing it, and the player shows the right game.\n- Upcoming games are back on league and team pages.\n- The bottom bar doesn't disappear anymore after you leave Multi-View in landscape.\n- Sports and Search tabs slide the same way as Favorites.\n- Home categories open and swipe back like the rest of iOS.\n- Descriptions and the recording setup screen snap instead of animating.\n- Cleaner player photos.\n\nQuestions or bugs? Come say hi in the [Discord](https://discord.gg/msq2tcd5Rg) or [open an issue](https://github.com/mongoosemonke504/OnsideTV/issues).\n",
+                    "downloadURL": "https://github.com/mongoosemonke504/OnsideTV/releases/download/V3.1.0/OnsideTV_V3.1.0.ipa",
+                    "size": 53455882
+                },
+                {
+                    "version": "V3.1.1",
+                    "date": "2026-11-27T05:04:05Z",
+                    "localizedDescription": "### **Install it over your current version**\n- **Coming from Onside TV V3.0.0 or V3.1.0?** Sideload this one on top and keep your login, favorites, recordings and settings.\n- **Coming from Nebulo?** Onside TV installs as a new app, so you'll have to log in again.\n- **You need iOS 26 or newer.**\n\n### **What's New**\n- **Update pop-up:** The app tells you when a new version is out, once per version. No more checking Settings.\n- **Clear a Live Activity:** There's an X on the Lock Screen card, so you can get rid of it any time.\n- **Finished games go away:** A Live Activity ends by itself after the game is over, even if the app is closed. iOS decides when the app gets to check, so it can take a little while.\n- **Team logos in Live Activities:** They now show up on the Lock Screen and in the Dynamic Island, even after your sideloading app re-signs Onside TV.\n- **Support link:** Now goes to Ko-fi.\n\n### **Better Streaming**\n- **Channels start fast and stay steady:** Auto Buffer starts every channel at 10 seconds and gives one that keeps stalling more, up to 20.\n- **Picture in Picture:** Opens quicker, with no buffering once it's up. On a busy provider (like a big game) it waits longer instead of giving up.\n- **Opening a new stream closes PiP:** The new one plays in the app instead of both playing at once.\n- **Network changes:** Switching between Wi-Fi and cellular reopens the stream on its own.\n- **Provider down:** Your channel list and guide stay put when your provider has a bad moment, instead of going empty.\n\n### **Recordings**\n- **They keep going:** A recording that loses the stream reconnects and keeps recording, so you don't end up with only the first few minutes.\n- **On time:** Recordings start on the clock, and the app tells you if iOS stopped it from recording.\n- **Safer:** Your login isn't saved inside your recordings anymore.\n\n### **Fixes**\n- **Passwords:** Stored in the iPhone's secure Keychain.\n- **M3U playlists:** Favorites, order, renamed and hidden channels stay right when the playlist changes.\n- **Tabs under the player:** Channels, Schedule and Recordings always slide now.\n- **Guide:** Keeps the old one if a download fails, and reads times the same on every phone.\n- **Crash fixes:** Swipe to delete, seeking, and the update link.\n- **Logos and artwork:** Broken images don't get saved as logos anymore.\n\nQuestions or bugs? Come say hi in the [Discord](https://discord.gg/msq2tcd5Rg) or [open an issue](https://github.com/mongoosemonke504/OnsideTV/issues).\n",
+                    "downloadURL": "https://github.com/mongoosemonke504/OnsideTV/releases/download/V3.1.1/OnsideTV_V3.1.1.ipa",
+                    "size": 53550760
+                },
+                {
+                    "version": "V3.2.1",
+                    "date": "2026-12-16T04:49:53Z",
+                    "localizedDescription": "### **Install it over your current version**\n- **Coming from Onside TV V3.0.0 or newer?** Sideload this one on top and keep your login, favorites, recordings and settings.\n- **Coming from Nebulo?** Onside TV installs as a new app, so you'll have to log in again.\n- **You need iOS 26 or newer.**\n\n### **Why it asks for your location**\n- **It's only for live scores on your Lock Screen.** iOS stops an app from updating a Live Activity while the phone is locked unless it has a reason to stay awake, and location is the one that works.\n- **Your location is never looked at, saved or sent anywhere.** It only runs while a game you follow is on or about to start.\n- **You can say no.** Everything else works the same, but the Lock Screen score may stop until you tap its update button.\n\n### **Live Scores**\n- **Much faster:** Games you follow and open game cards update about every 10 seconds, and live scores everywhere else about every 15.\n- **Live Activities keep up:** The score keeps moving with your phone locked.\n- **Update button:** If a Live Activity falls behind, tap it to get the latest score without opening the app.\n\n### **Game Cards**\n- **Compare teams before the game:** Win chance, season stats, form, leaders and injuries, with the better number marked. What you see depends on the sport.\n- **MMA:** Tap any fight to compare the two fighters.\n- **Team colors:** Stronger, and you can see both teams.\n- **Tables:** Each kind of place (Champions League, relegation and so on) has its own clear color.\n- **Back to where you were:** Closing a game you opened from a team or league page takes you back to that page.\n\n### **Watching**\n- **Busy streams:** If a game you open from its card won't play or keeps buffering, the app moves to another channel showing it.\n- **Guide:** Downloads less often, and not every time you open the app.\n- **Longer schedules:** The Schedule tab goes as far ahead as your guide does.\n\n### **Fixes**\n- **Recordings stuck on an ad:** You can skip through the whole recording now. Ones you already have get fixed the first time you open the app.\n- **Search:** The tabs always slide instead of sometimes jumping.\n- **Lineups:** Switching teams is instant.\n- **Games from team and league pages:** They open with their full stats and lineups.\n\nQuestions or bugs? Come say hi in the [Discord](https://discord.gg/msq2tcd5Rg) or [open an issue](https://github.com/mongoosemonke504/OnsideTV/issues).\n",
+                    "downloadURL": "https://github.com/mongoosemonke504/OnsideTV/releases/download/V3.2.1/OnsideTV_V3.2.1.ipa",
+                    "size": 53628329
+                }
+            ],
+            "appPermissions": {
+                "entitlements": [],
+                "privacy": {}
+            },
+            "patreon": {}
+        },
+        {
             "name": "OSS Weather",
             "bundleIdentifier": "com.akylas.weather",
             "marketplaceID": "",
@@ -1259,201 +1579,6 @@
                     "localizedDescription": "# Version 7.4.2\r\n\r\n## Fixes\r\n- Fixed tweets and replies being unable to be sent\r\n- Fixed extremely slow loading times by @tristanpinto in https://github.com/NeoFreeBird/app/pull/369\r\n\r\n## New Contributors\r\n* @tristanpinto made their first contribution in https://github.com/NeoFreeBird/app/pull/369\r\n\r\n**Full Changelog**: https://github.com/NeoFreeBird/app/compare/v7.4.1...v7.4.2",
                     "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v7.4.2/NeoFreeBird-sideloaded-Twitter_7.4.2_12.51.ipa",
                     "size": 295337284
-                }
-            ],
-            "appPermissions": {
-                "entitlements": [],
-                "privacy": {}
-            },
-            "patreon": {}
-        },
-        {
-            "name": "StikDebug",
-            "bundleIdentifier": "com.stik.stikdebug",
-            "marketplaceID": "",
-            "developerName": "StephenDev0",
-            "subtitle": "An on-device debugger/JIT enabler for iOS versions 17.4+, powered by idevice.",
-            "localizedDescription": "Features  \n- On-device debugging/Just-In-Time (JIT) compilation for supported apps via [`idevice`](https://github.com/jkcoxson/idevice).  \n- No special VPN/Network Extension entitlements required.  \n- Native UI for managing debugging/JIT-enabling.  \n- No data collection\u2014ensuring full privacy. ",
-            "iconURL": "https://raw.githubusercontent.com/StephenDev0/StikDebug/refs/heads/main/assets/StikJIT.png",
-            "tintColor": "#007aff",
-            "category": "developer",
-            "screenshots": [
-                "https://stikdebug.xyz/assets/source/home.png",
-                "https://stikdebug.xyz/assets/source/scripts.png",
-                "https://stikdebug.xyz/assets/source/settings.png"
-            ],
-            "versions": [
-                {
-                    "version": "2.3.7",
-                    "date": "2026-01-09T19:27:57Z",
-                    "localizedDescription": "- Amethyst and MeloNX Universal Script Support\r\n- LocalDevVPN links and warnings",
-                    "downloadURL": "https://github.com/StephenDev0/StikDebug/releases/download/2.3.7/StikDebug-2.3.7.ipa",
-                    "size": 12048589,
-                    "buildVersion": null,
-                    "minOSVersion": null
-                },
-                {
-                    "version": "2.3.6",
-                    "date": "2025-12-18T02:30:53Z",
-                    "localizedDescription": "This release works with LocalDevVPN",
-                    "downloadURL": "https://github.com/StephenDev0/StikDebug/releases/download/2.3.6/StikDebug-2.3.6.ipa",
-                    "size": 11996559,
-                    "buildVersion": null,
-                    "minOSVersion": null
-                },
-                {
-                    "version": "3.0.0",
-                    "date": "2026-02-25T21:26:35Z",
-                    "localizedDescription": "## What's New in 3.0.0\r\n\r\n> [!WARNING]\r\n> **Known Issue:** This update does not fix the iOS 26.4 issue that most users are currently experiencing. If you are having trouble on that specific version, this update will not resolve them.\r\n\r\n### New Features & Enhancements\r\n* **Interface Rework:** Simplified the UI with iOS 26 in mind and introduced a brand new Tools view. ([#328](https://github.com/StephenDev0/StikDebug/pull/328) by @StephenDev0)\r\n* **Background Support:** Added background audio and location persistence capabilities. ([#328](https://github.com/StephenDev0/StikDebug/pull/328) by @StephenDev0)\r\n* **App Expiry Tab:** Turned the Profiles tab into the new App Expiry tab. ([16f6615](https://github.com/StephenDev0/StikDebug/commit/16f6615e66627d0e4cba905f511db3de0193246d) by @hugeBlack)\r\n\r\n### Under the Hood\r\n* **Massive Codebase Cleanup:** Completed a semi-rewrite, removing approximately 10,000 lines of dead code, unused views, themes, feature flags, and placeholders. ([#328](https://github.com/StephenDev0/StikDebug/pull/328) by @StephenDev0)\r\n* **Improved `idevice` Handling:** Significantly improved the handling of JIT, mounts, profiles, and heartbeats, alongside better script organization and execution flow. ([#328](https://github.com/StephenDev0/StikDebug/pull/328) by @StephenDev0)\r\n* **Repository Improvements:** Updated the README, GitHub templates, and the CI workflow. ([#328](https://github.com/StephenDev0/StikDebug/pull/328) by @StephenDev0)\r\n\r\n### Deprecations & Removals\r\n* **Minitool Removal:** Removed the minitool utility as it is outdated and no longer useful. ([e9d9f35](https://github.com/StephenDev0/StikDebug/commit/e9d9f3578eb5558a18823559b0dabca0b501506d) by @hugeBlack)\r\n\r\n---\r\n**Full Changelog**: [2.3.7...3.0.0](https://github.com/StephenDev0/StikDebug/compare/2.3.7...3.0.0)",
-                    "downloadURL": "https://github.com/StephenDev0/StikDebug/releases/download/3.0.0/StikDebug-3.0.0.ipa",
-                    "size": 10456365
-                },
-                {
-                    "version": "3.0.1",
-                    "date": "2026-03-08T18:56:53Z",
-                    "localizedDescription": "The update is pretty cool. I\u2019ll update the release notes later.",
-                    "downloadURL": "https://github.com/StephenDev0/StikDebug/releases/download/3.0.1/StikDebug-3.0.1.ipa",
-                    "size": 10461243
-                },
-                {
-                    "version": "3.1.0",
-                    "date": "2026-03-30T17:53:28Z",
-                    "localizedDescription": "## What's Changed\r\n\r\n* Added support for iOS 26.4. A new pairing file must be created using [idevice pair](https://github.com/jkcoxson/idevice_pair/releases/latest)\r\n* Replaced the lockdown implementation with rppairing by @jkcoxson in #354\r\n* Fixed the port used for `location_simulation` via rppairing by @jkcoxson in #355\r\n* Added support for freezing and resuming processes\r\n* Improved location simulation stability and added route simulation based on local speed limits\r\n* Rewrote parts of the app in Swift and improved overall stability by @StephenDev0 in #358\r\n\r\n## Known Issues\r\n\r\n* DDI mounting is currently not working. This is planned to be fixed in the next update. As a workaround, you can use [idevice pair](https://github.com/jkcoxson/idevice_pair/releases/latest) to mount the DDI.\r\n\r\n**Full Changelog**: https://github.com/StephenDev0/StikDebug/compare/3.0.1...3.1.0",
-                    "downloadURL": "https://github.com/StephenDev0/StikDebug/releases/download/3.1.0/StikDebug-3.1.0.ipa",
-                    "size": 10889554
-                },
-                {
-                    "version": "3.1.1",
-                    "date": "2026-04-04T03:30:18Z",
-                    "localizedDescription": "## Changes\r\n\r\n- Updated the universal script\r\n- Added support for mounting the DDI over RSD",
-                    "downloadURL": "https://github.com/StephenDev0/StikDebug/releases/download/3.1.1/StikDebug-3.1.1.ipa",
-                    "size": 10973374
-                },
-                {
-                    "version": "3.1.2",
-                    "date": "2026-04-12T06:41:17Z",
-                    "localizedDescription": "Improved iOS 26/TXM JIT reliability.\r\n\r\n**Full Changelog**: https://github.com/StephenDev0/StikDebug/compare/3.1.1...3.1.2",
-                    "downloadURL": "https://github.com/StephenDev0/StikDebug/releases/download/3.1.2/StikDebug-3.1.2.ipa",
-                    "size": 10974298
-                },
-                {
-                    "version": "3.1.3",
-                    "date": "2026-05-18T14:50:17Z",
-                    "localizedDescription": "Includes performance improvements, bug fixes, quality of life improvements, a new news tab, and more.\r\n\r\n**Full Changelog**: https://github.com/StephenDev0/StikDebug/compare/3.1.2...3.1.3",
-                    "downloadURL": "https://github.com/StephenDev0/StikDebug/releases/download/3.1.3/StikDebug-3.1.3.ipa",
-                    "size": 11125407
-                },
-                {
-                    "version": "3.1.4",
-                    "date": "2026-06-01T01:12:08Z",
-                    "localizedDescription": "Fixed issues with TXM detection and fixed a few other weird issues.\r\n\r\n**Full Changelog**: https://github.com/StephenDev0/StikDebug/compare/3.1.3...3.1.4",
-                    "downloadURL": "https://github.com/StephenDev0/StikDebug/releases/download/3.1.4/StikDebug-3.1.4.ipa",
-                    "size": 11028217
-                },
-                {
-                    "version": "3.1.5",
-                    "date": "2026-06-01T11:32:37Z",
-                    "localizedDescription": "Fixed a bug that prevented the location simulator from starting.\r\n\r\n**Full Changelog**: https://github.com/StephenDev0/StikDebug/compare/3.1.4...3.1.5",
-                    "downloadURL": "https://github.com/StephenDev0/StikDebug/releases/download/3.1.5/StikDebug-3.1.5.ipa",
-                    "size": 11027579
-                },
-                {
-                    "version": "3.1.6",
-                    "date": "2026-06-17T04:07:42Z",
-                    "localizedDescription": "Fixes TXM checks for devices with A13/A14/M1 chips on iOS 27. Apps you want to enable JIT for require their own patches to work on those versions as well.",
-                    "downloadURL": "https://github.com/StephenDev0/StikDebug/releases/download/3.1.6/StikDebug-3.1.6.ipa",
-                    "size": 11028710
-                },
-                {
-                    "version": "3.1.7",
-                    "date": "2026-07-26T00:25:37Z",
-                    "localizedDescription": "Remove old screenshot scripts, rename UTM-Dolphin.js to legacy.js, fixes for the `script-name` query of the url scheme.",
-                    "downloadURL": "https://github.com/StephenDev0/StikDebug/releases/download/3.1.7/StikDebug-3.1.7.ipa",
-                    "size": 12815045
-                },
-                {
-                    "version": "3.1.8",
-                    "date": "2026-07-31T15:01:19Z",
-                    "localizedDescription": "Fix pairing file import, improve bounce-back reliability",
-                    "downloadURL": "https://github.com/StephenDev0/StikDebug/releases/download/3.1.8/StikDebug-3.1.8.ipa",
-                    "size": 12818500
-                },
-                {
-                    "version": "3.1.9",
-                    "date": "2026-08-01T20:09:58Z",
-                    "localizedDescription": "Attempted another fix for pairing files.\r\nRenamed `rp_pairing_file.plist` back to `pairingFile.plist`.\r\n\r\n**Full Changelog**: https://github.com/StephenDev0/StikDebug/compare/3.1.8...3.1.9",
-                    "downloadURL": "https://github.com/StephenDev0/StikDebug/releases/download/3.1.9/StikDebug-3.1.9.ipa",
-                    "size": 12822956
-                },
-                {
-                    "version": "3.1.10",
-                    "date": "2026-08-27T04:07:04Z",
-                    "localizedDescription": "**Full Changelog**: https://github.com/StikDebug/StikDebug/compare/3.1.9...3.1.10",
-                    "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.1.10/StikDebug-3.1.10.ipa",
-                    "size": 12824047
-                },
-                {
-                    "version": "3.1.11",
-                    "date": "2026-09-23T23:25:55Z",
-                    "localizedDescription": "Transitions to mounting the DDI via cryptex, should fix issues with the iPhone 18 Pro series.\n\n## What's Changed\n* Add Malloc Debugging by @Leviidev in https://github.com/StikDebug/StikDebug/pull/460\n\n## New Contributors\n* @Leviidev made their first contribution in https://github.com/StikDebug/StikDebug/pull/460\n\n**Full Changelog**: https://github.com/StikDebug/StikDebug/compare/3.1.10...3.1.11",
-                    "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.1.11/StikDebug-3.1.11.ipa",
-                    "size": 13515131
-                },
-                {
-                    "version": "3.1.12",
-                    "date": "2026-09-27T20:57:00Z",
-                    "localizedDescription": "Should fix issues with DDI for iOS versions below 26.4.\r\nAlso, lots of fixes and improvements for TXM scripts, location simulation, and keep-alives.\r\n\r\n**Full Changelog**: https://github.com/StikDebug/StikDebug/compare/3.1.11...3.1.12",
-                    "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.1.12/StikDebug-3.1.12.ipa",
-                    "size": 13544301
-                },
-                {
-                    "version": "3.1.13",
-                    "date": "2026-09-28T14:29:59Z",
-                    "localizedDescription": "Fix MeloCaf\u00e9 auto assign\n\n**Full Changelog**: https://github.com/StikDebug/StikDebug/compare/3.1.12...3.1.13",
-                    "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.1.13/StikDebug-3.1.13.ipa",
-                    "size": 13544310
-                },
-                {
-                    "version": "3.1.14",
-                    "date": "2026-10-12T03:13:42Z",
-                    "localizedDescription": "Add Husk support\n\n**Full Changelog**: https://github.com/StikDebug/StikDebug/compare/3.1.13...3.1.14",
-                    "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.1.14/StikDebug-3.1.14.ipa",
-                    "size": 13544340
-                },
-                {
-                    "version": "3.1.15",
-                    "date": "2026-10-15T14:31:50Z",
-                    "localizedDescription": "**Full Changelog**: https://github.com/StikDebug/StikDebug/compare/3.1.14...3.1.15\r\nAttempt to fix ServiceNotFound errors, add debugging",
-                    "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.1.15/StikDebug-3.1.15.ipa",
-                    "size": 13543234
-                },
-                {
-                    "version": "3.2.0",
-                    "date": "2026-10-30T03:02:00Z",
-                    "localizedDescription": "## What's Changed\r\n* Adds on-device pairing file creation and management for the local device, as well as external devices (Apple TV included)\r\n* Error cleanup\r\n* Fixes some connection issues\r\n* Prevent stale legacy pairing files overriding fresh imports by @mvanhorn in https://github.com/StikDebug/StikDebug/pull/479\r\n* Revert \"Prevent stale legacy pairing files overriding fresh imports\" by @CelloSerenity in https://github.com/StikDebug/StikDebug/pull/486\r\n* fix: release the route when playback finishes so a new spot can be set by @OpenUmar in https://github.com/StikDebug/StikDebug/pull/490\r\n* more prob\r\n\r\n## New Contributors\r\n* @mvanhorn made their first contribution in https://github.com/StikDebug/StikDebug/pull/479\r\n* @OpenUmar made their first contribution in https://github.com/StikDebug/StikDebug/pull/490\r\n\r\n**Full Changelog**: https://github.com/StikDebug/StikDebug/compare/3.1.15...3.2.0",
-                    "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.2.0/StikDebug-3.2.0.ipa",
-                    "size": 16818331
-                },
-                {
-                    "version": "3.2.1",
-                    "date": "2026-11-07T05:15:03Z",
-                    "localizedDescription": "- More error cleanup\r\n- Chinese (Simplified) localization\r\n- Kill processes via name via url scheme\r\n- FYI- StikDebug now requires Xcode 27+\n\n## What's Changed\n* Added Chinese localization by @jlj1102 in https://github.com/StikDebug/StikDebug/pull/494\n\n## New Contributors\n* @jlj1102 made their first contribution in https://github.com/StikDebug/StikDebug/pull/494\n\n**Full Changelog**: https://github.com/StikDebug/StikDebug/compare/3.2.0...3.2.1",
-                    "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.2.1/StikDebug-3.2.1.ipa",
-                    "size": 16924629
-                },
-                {
-                    "version": "3.2.2",
-                    "date": "2026-11-08T22:05:57Z",
-                    "localizedDescription": "- Fix Utsuro, Henge, and \"MeloCafe\"\n\n**Full Changelog**: https://github.com/StikDebug/StikDebug/compare/3.2.1...3.2.2",
-                    "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.2.2/StikDebug-3.2.2.ipa",
-                    "size": 16924687
-                },
-                {
-                    "version": "3.3.0",
-                    "date": "2026-12-10T01:26:49Z",
-                    "localizedDescription": "- Migrate off LocalDevVPN\r\n- Location simulation and route screen overhaul.\r\n- LiVe AcTiViTiEs! Try a new route simulation then leave the app! (Doesn't work in LC) This was really fun to make lol.\r\n\r\n**Full Changelog**: https://github.com/StikDebug/StikDebug/compare/3.2.2...3.3.0",
-                    "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.3.0/StikDebug-3.3.0.ipa",
-                    "size": 17353262
                 }
             ],
             "appPermissions": {
@@ -2717,117 +2842,6 @@
                     "localizedDescription": "## What\u2019s new:\r\n- iPhone Duo support.\r\n- iPhone Duo oriented VLC mode, in tabletop mode, watch on the top half and keep VLC\u2019s playback controls within reach on the bottom half.\r\n- Pinch to fill. Pinch out in VLC to fill the screen, then pinch in to fit the whole picture again.\r\n- Tamil and Turkish are now available in iTorrent.\r\n\r\n## Improvements:\r\n- Polished navigation and toolbars for iOS 27.\r\n- Refreshed download Live Activities on the Lock Screen.\r\n- Updated libtorrent to 2.1.2 \r\n- Improved Picture in Picture and AirPlay playback in VLC.\r\n- Refreshed the Patreon supporters list.\r\n\r\n## Fixes:\r\n- Fixed false download-complete notifications when reopening the app.\r\n- Fixed crashes when browsing torrent files or managing trackers.\r\n- Improved stability when switching background download modes.\r\n\r\nFull Changelog [v2.2.0-1\u2026v2.3.0-1](https://github.com/XITRIX/iTorrent/compare/v2.2.0-1...v2.3.0-1)",
                     "downloadURL": "https://github.com/XITRIX/iTorrent/releases/download/v2.3.0-1/iTorrent.ipa",
                     "size": 25073464
-                }
-            ],
-            "appPermissions": {
-                "entitlements": [],
-                "privacy": {}
-            },
-            "patreon": {}
-        },
-        {
-            "name": "NebuloIPTV",
-            "bundleIdentifier": "personal.Nebulo",
-            "marketplaceID": "",
-            "developerName": "mongoosemonke504",
-            "subtitle": "Constant releases of my clean IPTV app with a built in sports score center",
-            "localizedDescription": "A modern, high-performance IPTV player built for iOS using SwiftUI, AVKit, and Combine.\n\n\u2728 Features\nUniversal Login Support:\nXtream Codes API: Standard login for most providers.\nM3U / M3U8 Playlists: Powerful parser for local or remote playlist files.\nStalker Portal: Support for MAG-style portal links.\n\ud83c\udfc0 Intelligent Sports Center:\nReal-Time Scores: Integration with ESPN API for live scores.\nSmart Search: Fuzzy matching logic automatically finds the best stream for a specific game (prioritizing 60fps/FHD streams).\nMulti-League Support: NBA, NFL, MLB, NHL, Premier League, UCL, Europa League, Ligue 1, and more.\n\ud83c\udfa8 Nebula UI Engine:\nCustom, interactive animated background using SwiftUI `Canvas`.\nGlassmorphic design with adaptable layouts (Sidebar for iPad/Landscape, Standard for iPhone).\nFully customizable colors and animation speeds.\n\u26a1\ufe0f Advanced Player:\nPicture-in-Picture (PiP): Multitask while watching.\nAirPlay 2: Cast directly to Apple TV or compatible smart TVs.\nQuality Detection: Auto-tags streams as SD, HD, or 4K based on resolution.",
-            "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ee/00/af/ee00af75-4d23-3465-95e3-a4ea787abfe7/Placeholder.mill/400x400bb-75.webp",
-            "tintColor": "#007aff",
-            "category": "utilities",
-            "screenshots": [
-                "https://private-user-images.githubusercontent.com/249367002/531021449-89d2b1bf-bab3-463f-afa5-8cb366582626.PNG?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Njg0NDY1ODEsIm5iZiI6MTc2ODQ0NjI4MSwicGF0aCI6Ii8yNDkzNjcwMDIvNTMxMDIxNDQ5LTg5ZDJiMWJmLWJhYjMtNDYzZi1hZmE1LThjYjM2NjU4MjYyNi5QTkc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYwMTE1JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MDExNVQwMzA0NDFaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT05OGZhNmI2ODUyYjc3ZTc3Y2YxYjQ4YTA3YWJkNTVhY2M4MmQ5NTVjOTg3NzBjMDBjNTZkMzE4MmEzY2ExM2M0JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.tYhDxlAZVxzBgjD2ZL6CMrTWArWeJvUrgMmBCwklNDA",
-                "https://private-user-images.githubusercontent.com/249367002/531021848-f4b1c02b-603f-4111-81a3-2b114199d306.PNG?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Njg0NDY1ODEsIm5iZiI6MTc2ODQ0NjI4MSwicGF0aCI6Ii8yNDkzNjcwMDIvNTMxMDIxODQ4LWY0YjFjMDJiLTYwM2YtNDExMS04MWEzLTJiMTE0MTk5ZDMwNi5QTkc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYwMTE1JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MDExNVQwMzA0NDFaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT02NDU2MDQ1N2NhNGQzNDRjMzgzOWMzNGZjMzhjZGEwNjdlMDY0MDljZTA3MmRiYzExY2QzNWNmMGNhNDVjYzQ4JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.4FHqvSE5fvXySbitrQmhOV4QuJ4XWhP9gMgkYBhuvFY",
-                "https://private-user-images.githubusercontent.com/249367002/531022014-290e074a-debe-4875-85c9-06310eceeb04.PNG?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Njg0NDY1ODEsIm5iZiI6MTc2ODQ0NjI4MSwicGF0aCI6Ii8yNDkzNjcwMDIvNTMxMDIyMDE0LTI5MGUwNzRhLWRlYmUtNDg3NS04NWM5LTA2MzEwZWNlZWIwNC5QTkc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYwMTE1JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MDExNVQwMzA0NDFaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1lMWIyNDZjNTIwODFiMDY0Yzk5MDdiNTE0NGIxZGI1MGY2MzhlYzk4YzNmNWIxN2ExNDMwNjIyNjE3MDQ2NmY1JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.fEASoJFAZKAcSfL-T8-Quq58Ssaj9CcJIDJf3gSt0XE",
-                {
-                    "imageURL": "https://private-user-images.githubusercontent.com/249367002/531021614-33214bb6-b0e4-4adf-871d-5bb79a37e6ce.PNG?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Njg0NDY1ODEsIm5iZiI6MTc2ODQ0NjI4MSwicGF0aCI6Ii8yNDkzNjcwMDIvNTMxMDIxNjE0LTMzMjE0YmI2LWIwZTQtNGFkZi04NzFkLTViYjc5YTM3ZTZjZS5QTkc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYwMTE1JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MDExNVQwMzA0NDFaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1jZWFmNDM0NmQ1ZTBkMjEzNjQyYmQ4NjFlMjBlYTk3NGU1ZmM5NDdkODk1MGU1Nzg0YmFjNmZhZjllZDEwM2JjJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.MtwTsIJeDuU1zTfGcTufJWbT3TDoV_N3uBeWj8CRXco",
-                    "width": 2622,
-                    "height": 1206
-                },
-                {
-                    "imageURL": "https://private-user-images.githubusercontent.com/249367002/531021614-33214bb6-b0e4-4adf-871d-5bb79a37e6ce.PNG?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Njg0NDY1ODEsIm5iZiI6MTc2ODQ0NjI4MSwicGF0aCI6Ii8yNDkzNjcwMDIvNTMxMDIxNjE0LTMzMjE0YmI2LWIwZTQtNGFkZi04NzFkLTViYjc5YTM3ZTZjZS5QTkc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYwMTE1JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MDExNVQwMzA0NDFaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1jZWFmNDM0NmQ1ZTBkMjEzNjQyYmQ4NjFlMjBlYTk3NGU1ZmM5NDdkODk1MGU1Nzg0YmFjNmZhZjllZDEwM2JjJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.MtwTsIJeDuU1zTfGcTufJWbT3TDoV_N3uBeWj8CRXco",
-                    "width": 2622,
-                    "height": 1206
-                },
-                {
-                    "imageURL": "https://private-user-images.githubusercontent.com/249367002/531021614-33214bb6-b0e4-4adf-871d-5bb79a37e6ce.PNG?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Njg0NDY1ODEsIm5iZiI6MTc2ODQ0NjI4MSwicGF0aCI6Ii8yNDkzNjcwMDIvNTMxMDIxNjE0LTMzMjE0YmI2LWIwZTQtNGFkZi04NzFkLTViYjc5YTM3ZTZjZS5QTkc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYwMTE1JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MDExNVQwMzA0NDFaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1jZWFmNDM0NmQ1ZTBkMjEzNjQyYmQ4NjFlMjBlYTk3NGU1ZmM5NDdkODk1MGU1Nzg0YmFjNmZhZjllZDEwM2JjJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.MtwTsIJeDuU1zTfGcTufJWbT3TDoV_N3uBeWj8CRXco",
-                    "width": 2622,
-                    "height": 1206
-                }
-            ],
-            "versions": [
-                {
-                    "version": "V2.2",
-                    "date": "2026-01-14T05:40:01Z",
-                    "localizedDescription": "What's New in V2.4\r\n\r\n   * Redesigned Dashboard: A completely new home screen with Quick Access cards\r\n     for Favorites, Sports, and Recordings.\r\n   * Multi-Playlist & EPG Support: Log into multiple accounts and add custom\r\n     external EPG links to run simultaneously.\r\n   * Stream Recording: Built-in support to record live content and manage your\r\n     library directly in the app.\r\n   * Advanced Sports Logic: Improved smart-search logic to automatically match\r\n     games to the best available streams in the Sports section.\r\n   * Optimized Playback: Faster channel switching and smoother streaming\r\n     performance using updated VLC and KSPlayer engines.\r\n   * UI Customization: Fully adjustable button transparency and color settings,\r\n     plus custom nebula background effects.\r\n   * Captions: Added support for subtitles and closed captions on compatible\r\n     streams.\r\n   * In-App Updates: Check for and install the latest versions of Nebulo\r\n     directly from the settings menu.\r\n   * Performance: Extensive code cleanup and bug fixes for a faster, more stable\r\n     experience.\r\n",
-                    "downloadURL": "https://github.com/mongoosemonke504/NebuloIPTV/releases/download/V2.2/Nebulo_V2.2.14.ipa",
-                    "size": 56228678,
-                    "buildVersion": null,
-                    "minOSVersion": null
-                },
-                {
-                    "version": "V2.1",
-                    "date": "2025-12-31T05:29:04Z",
-                    "localizedDescription": "**Hot Fix**\r\n\r\nAfter my post to reddit I received a lot of useful feedback that I thought I would go ahead and implement. The following changes are below: \r\n\r\n**Stalker/MAC under construction it doesn't work right now**\r\n\r\n- New settings UI\r\n- Buttons to go forward or backward one channel\r\n\r\n- **Support for multiple playlists**\r\n\r\n- **Support for multiple EPGs**\r\n\r\n- Sort of in app updates. I can't really without a $99 a year dev account so right now it checks if you are up to date and if your not it will send you to the latest release tab in GitHub\r\n\r\n- **Completely revamped the speed of the player so channels will load much faster now closer to other apps like Smarters IPTV**\r\n\r\n- Slight refresh to the multi view section so channels don't reload every time a new channel is added.\r\n\r\n- mini player doesn't reload every time it is activated same for when the user goes back to full screen.",
-                    "downloadURL": "https://github.com/mongoosemonke504/NebuloIPTV/releases/download/V2.1/Nebulo_V2.1.8.ipa",
-                    "size": 5347319,
-                    "buildVersion": null,
-                    "minOSVersion": null
-                },
-                {
-                    "version": "V2.0",
-                    "date": "2025-12-30T06:07:00Z",
-                    "localizedDescription": "  \ud83d\ude80 Nebulo V2.0 - The Ultimate iOS IPTV Experience\r\n\r\n  Nebulo V2.0 is here! This is a complete rewrite and a massive leap forward,\r\n  bringing desktop-class features to your iPhone and iPad. With a stunning\r\n  glassmorphism UI, Multi-View support, and a dedicated Sports Center, Nebulo\r\n  defines how IPTV should look and feel on iOS.\r\n\r\n  \u2728 New Features\r\n\r\n  \ud83d\udcfa Multi-View Mode\r\n  Watch up to 4 streams simultaneously! Perfect for sports days or tracking\r\n  multiple news channels.\r\n   - Grid layout for 2x2 viewing.\r\n   - Seamlessly add channels from the player or context menus.\r\n   - Audio focus switching with a simple tap.\r\n\r\n  \u23ef\ufe0f All-New Custom Video Player\r\n  Built on top of AVKit for maximum performance and battery efficiency.\r\n   - Smart Picture-in-Picture (PiP): Now with refined logic\u2014PiP only activates\r\n     when you want it and automatically dismisses when you switch streams.\r\n   - Quick Switcher: Swipe up to surf channels without leaving the stream.\r\n   - Quality Indicators: Auto-detects 4K, 1080p, 720p, and SD streams.\r\n   - Mini Player: Keep watching in-app while browsing the guide.\r\n\r\n  \u26bd Sports Center & Smart EPG\r\n   - Sports Hub: A dedicated view to find live events quickly.\r\n   - Dynamic EPG: Live program updates with a \"Dynamic Island\" style loading\r\n     indicator.\r\n   - Smart Search: Find channels, categories, and current programs instantly.\r\n\r\n  \ud83c\udfa8 Stunning UI/UX\r\n   - Nebula Backgrounds: Dynamic, colorful backgrounds that breathe with the\r\n     app.\r\n   - Adaptive Layouts: Optimized interfaces for both iPhone (Standard) and iPad\r\n     (Sidebar/Landscape).\r\n   - Glassmorphism: Modern, translucent aesthetics throughout the app.\r\n\r\n  \ud83d\udee0 Under the Hood\r\n   - Performance: Significant optimizations in stream loading and memory\r\n     management.\r\n   - Stability: Fixed issues with background audio and stream switching.\r\n   - Stack: 100% SwiftUI & Combine.\r\n\r\n\r\n  Note: Requires a valid Xtream Codes, m3u, or stalker portal this is just an app it does not provide any of this.\r\n\r\n  ---\r\n\r\n  \u2764\ufe0f Support the Project\r\n\r\n  Nebulo is free and open-source. If you enjoy using it, consider buying me a\r\n  coffee!\r\n\r\n  <a href=\"https://buymeacoffee.com/mongoosemonke\">\r\n    <img\r\n  src=\"https://camo.githubusercontent.com/2103f6f19430c25368a3350117da5b736b008d\r\n  776858e772b226e642398555e0/68747470733a2f2f63646e2e6275796d6561636f666665652e6\r\n  36f6d2f627574746f6e732f76322f64656661756c742d79656c6c6f772e706e67\" alt=\"Buy Me\r\n  A Coffee\" width=\"160\">\r\n  </a>\r\n\r\n  ---\r\n\r\n  Found a bug? Open an issue!",
-                    "downloadURL": "https://github.com/mongoosemonke504/NebuloIPTV/releases/download/V2.0/NebuloV2.0.3.ipa",
-                    "size": 5238365,
-                    "buildVersion": null,
-                    "minOSVersion": null
-                },
-                {
-                    "version": "V1.1",
-                    "date": "2025-12-16T22:37:47Z",
-                    "localizedDescription": "This update brings a major new login method, significant video player upgrades, multiview, and highly requested UI fixes.\r\n\r\nNew Features\r\n * MAC Address / Stalker Portal Support: You can now login using a Portal URL and MAC Address (00:1A:79...). The app handles the handshake automatically.\r\n * Picture-in-Picture (PiP): Added a PiP toggle to the video player overlay. Watch your streams while using other apps!\r\n * Seek Controls: Added -10s and +10s buttons to the player overlay.\r\n * \"Jump to Live\" Button: The new LIVE indicator is now interactive. If you are behind, tap it to jump instantly to the latest point in the stream.\r\n *  Multiview: Added a multi-view section to watch up to 4 streams at the same time\r\n\r\nImprovements\r\n * Smart Search Fallback: If a specific game isn't found in Sports Center, the app now automatically searches for the broadcasting network (e.g., \"ESPN\") instead of showing zero results.\r\n * Sidebar Organization: Reordered sidebar items for better access: Recently Watched \u2192 Favorites \u2192 Sports Center \u2192 Multi-View \u2192 All Channels.\r\n * Update Logic: Added a \"Don't Ask Again\" option to the update alert to mute notifications for a specific version.\r\n * Login UI: Redesigned the login picker to support two lines of text, preventing cutoff on smaller screens.\r\n * More soccer leagues: Added more soccer leagues in the sports center section (Ligue 1, Serie A, Liga MX, and more)\r\n \r\nBug Fixes\r\n * Fixed Video Freezing: Completely rewrote the buffer logic to prevent the player from getting stuck on the first frame or freezing indefinitely during network stalls.\r\n * Fixed Multi-View Cropping: Streams in multi-view mode now show the full video picture instead of zooming in and cropping the edges.\r\n * Fixed Text Cutoff: Login instructions and titles now auto-shrink to fit any screen size without being cut off.\r\n \r\nHow to Install:\r\nDownload the .ipa file below and install via SideStore, AltStore, or TrollStore.\r\n",
-                    "downloadURL": "https://github.com/mongoosemonke504/NebuloIPTV/releases/download/V1.1/Nebulo.V1.1.ipa",
-                    "size": 2336382,
-                    "buildVersion": null,
-                    "minOSVersion": null
-                },
-                {
-                    "version": "Release",
-                    "date": "2025-12-12T22:35:17Z",
-                    "localizedDescription": "First iteration of my IPTV app",
-                    "downloadURL": "https://github.com/mongoosemonke504/NebuloIPTV/releases/download/Release/Nebulo.ipa",
-                    "size": 2257619,
-                    "buildVersion": null,
-                    "minOSVersion": null
-                },
-                {
-                    "version": "V2.3",
-                    "date": "2026-02-01T23:41:23Z",
-                    "localizedDescription": "### **What's New in V2.3?**\r\n\r\n### **Major Improvements**\r\n- **Expanded Sports Section:** New categories for soccer and more sports added\r\n       - Settings to customize sports tabs, press and hold on a game for more options, language and resolution tags added, improved the searching for game.\r\n\r\n- **Stronger recording abilities:** The user can now record in the background when the phone is off, can now watch another stream while one is recording, recording will start again if app is force quit, replaced the recording function with one that can fill in any gaps leading to a much more stable experience.\r\n\r\n- **Fixed KSPlayer bug:** KSPlayer is much more reliable now with some bug fixes.\r\n\r\n- **Increased Multi-view reliability:** Multi-view should now work smoother with bug fixed. Made the layout much cleaner and more optimized\r\n\r\n### **UI/UX Improvements**\r\n- **Significantly Quicker Startup:** After logging in for the first time, loading is much faster and the epg updates either manually or once every 24 hours.\r\n\r\n- **Smart Progress Bar:** Progress bar is accurate after the first time it loads.\r\n\r\n- **Settings Upgrades:** \r\n       - Added a \"System Up to Date\" confirmation for manual update checks.\r\n       - Consolidated EPG loading status into the main overlay.\r\n       - Added a \"System Up to Date\" confirmation for manual update checks.\r\n\r\n### **Bug Fixes and Stability**\r\n- **EPG Parsing:** EPG parsing is faster and more efficient.\r\n- **KSPlayer Stalling:** KSPlayer would stop working after 30 seconds but it is much more stable now\r\n- **Memory Optimization:** Fixed memory leaks in the recording manager that would mess things up and crash app.\r\n\r\n### **Under the Hood**\r\n- **Update Checker Connected to GitHub:** Checks github to see if any updates have been released.\r\n- **FFmpegKit:** Switched to a more stable and up to date version of FFmpegKit which helped to fix KSPlayer's stability issues.",
-                    "downloadURL": "https://github.com/mongoosemonke504/NebuloIPTV/releases/download/V2.3/Nebulo_V2.3.ipa",
-                    "size": 56279112
-                },
-                {
-                    "version": "V3.0.0",
-                    "date": "2026-09-28T14:29:27Z",
-                    "localizedDescription": "### **Nebulo is now Onside TV!**\nSame app, new name, and the biggest update so far.\n\n### **Read this before you install**\n- **You need iOS 26 or newer.** If your phone is on an older version, stay on Nebulo V2.3 for now.\n- **Onside TV installs as a new app next to Nebulo.** You'll have to log in again, and your favorites and settings from Nebulo won't carry over. Once you're set up you can delete Nebulo.\n- **There's just one IPA this time**, no backup version.\n\n### **What's New**\n- **New look:** Liquid Glass all through the app, a new home screen with big channel cards and a full screen hero at the top.\n- **Way bigger sports section:** Game cards with lineups, stats, momentum, shot maps, win probability and box scores, plus standings, team pages and schedules.\n- **Favorite teams:** Follow your teams, leagues, drivers and golfers and see their next game or live score on the home screen.\n- **Live Activities:** Follow the score from your Lock Screen and Dynamic Island.\n- **Smarter game search:** Tap a game and the app checks your TV guide for both teams around the start time, then plays the right channel or shows you the best matches.\n- **New search:** Live games, recently watched channels and your categories all in one place.\n- **Recordings:** Stop, delete or jump to the live channel right from the recordings section, and recordings now show their own guide info.\n- **Connection warning:** If your provider only gives you one connection, the app warns you before watching something else would cut off a recording.\n\n### **Fixes**\n- If your login is wrong the app now tells you, instead of dropping you on an empty home screen. The guide also loads right away the first time you log in.\n- Streams don't keep playing sound anymore after you close them and lock your phone.\n- Smoother scrolling and less heat.\n- Show pictures on the home screen only appear when they actually match the show.\n\n### **Under the Hood**\n- The code is open source now under the MIT license.\n- Update checks still come from GitHub, so you'll get a heads up in Settings when a new version is out.\n\nQuestions or bugs? Come say hi in the [Discord](https://discord.gg/msq2tcd5Rg) or [open an issue](https://github.com/mongoosemonke504/OnsideTV/issues).\n",
-                    "downloadURL": "https://github.com/mongoosemonke504/OnsideTV/releases/download/V3.0.0/OnsideTV_V3.0.0.ipa",
-                    "size": 51168260
-                },
-                {
-                    "version": "V3.1.0",
-                    "date": "2026-11-25T04:41:14Z",
-                    "localizedDescription": "### **Install it over your current version**\n- **Coming from Onside TV V3.0.0?** Sideload this one on top and keep your login, favorites and settings.\n- **Coming from Nebulo?** Onside TV installs as a new app, so you'll have to log in again.\n- **You need iOS 26 or newer.**\n\n### **What's New**\n- **Player pages:** Tap anyone in a team's squad to see their season, average rating, recent games and stats.\n- **App icons:** 12 new icons to pick from in Settings. The original is still there too.\n- **Picture in Picture for recordings:** It starts from where you are and picks up from the same spot when you go back to full screen. HEVC recordings open in the mini player instead.\n- **Tap the score in the player:** It opens the game card with the stats and lineups.\n- **Player of the match:** Gets crowned at full time, and big performances now get the ratings they deserve.\n- **Connection notice in Multi-View:** The app tells you if you're opening more streams than your provider allows.\n\n### **Better Streaming**\n- **Picture in Picture on live channels:** Opens with one press and buffers a lot less. It can run up to about 30 seconds behind live, since that's what keeps it smooth.\n- **Multi-View:** Bigger buffers, streams start one after another, and a stream that dies reconnects by itself. You still need a provider that allows as many connections as you want streams.\n- **No more reloading:** Healthy streams don't get reloaded every 30 seconds anymore.\n\n### **Fixes**\n- Tapping a game only plays a channel that's really showing it, and the player shows the right game.\n- Upcoming games are back on league and team pages.\n- The bottom bar doesn't disappear anymore after you leave Multi-View in landscape.\n- Sports and Search tabs slide the same way as Favorites.\n- Home categories open and swipe back like the rest of iOS.\n- Descriptions and the recording setup screen snap instead of animating.\n- Cleaner player photos.\n\nQuestions or bugs? Come say hi in the [Discord](https://discord.gg/msq2tcd5Rg) or [open an issue](https://github.com/mongoosemonke504/OnsideTV/issues).\n",
-                    "downloadURL": "https://github.com/mongoosemonke504/OnsideTV/releases/download/V3.1.0/OnsideTV_V3.1.0.ipa",
-                    "size": 53455882
-                },
-                {
-                    "version": "V3.1.1",
-                    "date": "2026-11-27T05:04:05Z",
-                    "localizedDescription": "### **Install it over your current version**\n- **Coming from Onside TV V3.0.0 or V3.1.0?** Sideload this one on top and keep your login, favorites, recordings and settings.\n- **Coming from Nebulo?** Onside TV installs as a new app, so you'll have to log in again.\n- **You need iOS 26 or newer.**\n\n### **What's New**\n- **Update pop-up:** The app tells you when a new version is out, once per version. No more checking Settings.\n- **Clear a Live Activity:** There's an X on the Lock Screen card, so you can get rid of it any time.\n- **Finished games go away:** A Live Activity ends by itself after the game is over, even if the app is closed. iOS decides when the app gets to check, so it can take a little while.\n- **Team logos in Live Activities:** They now show up on the Lock Screen and in the Dynamic Island, even after your sideloading app re-signs Onside TV.\n- **Support link:** Now goes to Ko-fi.\n\n### **Better Streaming**\n- **Channels start fast and stay steady:** Auto Buffer starts every channel at 10 seconds and gives one that keeps stalling more, up to 20.\n- **Picture in Picture:** Opens quicker, with no buffering once it's up. On a busy provider (like a big game) it waits longer instead of giving up.\n- **Opening a new stream closes PiP:** The new one plays in the app instead of both playing at once.\n- **Network changes:** Switching between Wi-Fi and cellular reopens the stream on its own.\n- **Provider down:** Your channel list and guide stay put when your provider has a bad moment, instead of going empty.\n\n### **Recordings**\n- **They keep going:** A recording that loses the stream reconnects and keeps recording, so you don't end up with only the first few minutes.\n- **On time:** Recordings start on the clock, and the app tells you if iOS stopped it from recording.\n- **Safer:** Your login isn't saved inside your recordings anymore.\n\n### **Fixes**\n- **Passwords:** Stored in the iPhone's secure Keychain.\n- **M3U playlists:** Favorites, order, renamed and hidden channels stay right when the playlist changes.\n- **Tabs under the player:** Channels, Schedule and Recordings always slide now.\n- **Guide:** Keeps the old one if a download fails, and reads times the same on every phone.\n- **Crash fixes:** Swipe to delete, seeking, and the update link.\n- **Logos and artwork:** Broken images don't get saved as logos anymore.\n\nQuestions or bugs? Come say hi in the [Discord](https://discord.gg/msq2tcd5Rg) or [open an issue](https://github.com/mongoosemonke504/OnsideTV/issues).\n",
-                    "downloadURL": "https://github.com/mongoosemonke504/OnsideTV/releases/download/V3.1.1/OnsideTV_V3.1.1.ipa",
-                    "size": 53550760
                 }
             ],
             "appPermissions": {
