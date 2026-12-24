@@ -10,6 +10,126 @@
     "headerURL": "https://raw.githubusercontent.com/JohnHerbertDev/ipadump/refs/heads/main/scrapedIcons/Essential_Repo_Banner.png",
     "apps": [
         {
+            "name": "Pocket8",
+            "bundleIdentifier": "com.jevon.pocket8",
+            "marketplaceID": "",
+            "developerName": "jevonlipsey",
+            "subtitle": "A Native PICO-8 Emulator for iOS.",
+            "localizedDescription": "Pocket8\nA native PICO-8 emulator for iOS that bridges the gap between web flexibility and native filesystem access!\n\nFeatures:\n- Native Persistence: Implements a custom \"Handoff & Sync\" protocol ensuring 100% save-state integrity across app restarts.\n- Quick Save & Load: The only PICO-8 experience with instant save states. Freeze time and resume anywhere, across devices.\n\n- Adaptive Controls: Custom Gameboy-esque controls with beautiful haptics. Emulator works in portrait and landscape modes.\n- Smart Library: Automatically extracts cartridge labels and metadata, presenting your collection in a polished grid.\n\nProject Status:\nThis is a solo dev project designed to push the limits of WebAssembly-to-Native bridging. While an App Store release is a future possibility that I'm gunning for, the current priority is maintaining an uncompromised, open-source experience for the PICO-8 community.\n\nHow to Get Games\nPocket8 uses standard PICO-8 cartridges\n1.  Visit the BBS**: Go to https://www.lexaloffle.com/bbs/ or https://itch.io/games/tag-pico-8\n2.  Look for the Cart: You need the cartridge file, not a zip or exe. Look for the little square image that looks like the game cover.\n3.  Save It:\n    - Desktop: Right-click the small \"Cart\" icon -> \"Save Image As\".\n    - iOS: Tap and hold the cart image -> \"Save to Files\".\n4.  Import: In Pocket8, tap the `+` icon and select your saved `.p8.png` file.\n\nPro Tip: If you see a file named `thumb.png` or `cover.png ...`, that's usually just a picture. You specifically need the file that often ends in `.p8.png` and looks like a game cartridge.",
+            "iconURL": "https://raw.githubusercontent.com/jevonlipsey/pico-ios/main/ios/App/App/Assets.xcassets/AppIcon.appiconset/1024.png",
+            "tintColor": "#8e2de2",
+            "category": "entertainment",
+            "screenshots": [
+                "https://github.com/jevonlipsey/pico-ios/raw/main/assets/quickload.gif",
+                {
+                    "imageURL": "https://github.com/jevonlipsey/pico-ios/raw/main/assets/xzero-joystick.gif",
+                    "width": 1561,
+                    "height": 720
+                },
+                "https://github.com/jevonlipsey/pico-ios/raw/main/assets/libscroll-new.gif"
+            ],
+            "versions": [
+                {
+                    "version": "1.5",
+                    "date": "2025-12-30T07:37:04Z",
+                    "localizedDescription": "One of my biggest updates so far. Pocket8 is now officially running on Android!\r\n\r\n**New Features:**\r\n- **Android Support:** There was a huge demand for this. I'm listening! I don't have an Android device to test on currently, so please leave feedback.\r\n- **Multicart Support:** .p8.png Multi-Cart titles are now supported. **Note: .p8 Multi-Cart titles are not.** The current engine is a web-build, and does not usually support .p8 files or multicart titles at all. However, games that use absolute file names when loading carts in their code work fine. An example of a working multicart game is [Golf Monday](https://johanpeitz.itch.io/golf-monday).\r\n- **Library Management:** You can now rename and favorite your carts. Long-press to organize your collection.\r\n\r\n<p align=\"center\">\r\n  <img src=\"https://raw.githubusercontent.com/jevonlipsey/pico-ios/main/assets/pocket8v1.5-demo.gif\" width=\"80%\" alt=\"demo-gif\" />\r\n</p>\r\n\r\n**Coming Soon:**\r\n- **Official integration is in the works!** I've been in touch with Zep, and we are collaborating towards making Pocket8 the official playing experience on iOS and mobile. Stay tuned.\r\n- Gamepad support + fullscreen mode, for Android handhelds specifically.\r\n- Check the Github issues for more small things I plan on adding.",
+                    "downloadURL": "https://github.com/jevonlipsey/pico-ios/releases/download/v1.5/pocket8.ipa",
+                    "size": 5281979,
+                    "buildVersion": null,
+                    "minOSVersion": null
+                },
+                {
+                    "version": ".1.4.2",
+                    "date": "2025-12-27T11:30:02Z",
+                    "localizedDescription": "- added virtual joystick option in settings if you dont want to use the dpad\r\n- autosave every 10 minutes, added multiple manual saves support\r\n- more ui polish",
+                    "downloadURL": "https://github.com/jevonlipsey/pico-ios/releases/download/v.1.4.2/pocket8.ipa",
+                    "size": 14236112,
+                    "buildVersion": null,
+                    "minOSVersion": null
+                },
+                {
+                    "version": "1.4.1",
+                    "date": "2025-12-27T09:06:44Z",
+                    "localizedDescription": "Dpad corrections and optimizations.\r\n\r\n- Fixed cardinal directions being difficult to input. Diagonals were too easy, this has been eased.\r\n- Asymmetric ergonomics - up-left diagonal is easier to hit, its area has been widened to support natural motion of the thumb.\r\n- \"Finger Rolling' support added, as to push the face buttons without having to lift first. Suggested by u/Ruvalolowa.\r\n- Auto-save on pause/exit\r\n- blurs on buttons weren't on their own GPU layers, this has been fixed for a big performance increase.\r\n- input mapping was creating massive garbage, this has been fixed.\r\n- implemented silent-buffer to keep the iOS audio thread awake, greatly improving audio latency\r\n\r\nEnjoy!\r\n",
+                    "downloadURL": "https://github.com/jevonlipsey/pico-ios/releases/download/v1.4.1/pocket8.ipa",
+                    "size": 14234978,
+                    "buildVersion": null,
+                    "minOSVersion": null
+                },
+                {
+                    "version": "1.4",
+                    "date": "2025-12-26T09:50:34Z",
+                    "localizedDescription": "v1.4 adds native BBS Explorer, making it easy to discover and enjoy thousands of community-made indie games for free.\r\n\r\nFeatures:\r\n\r\n- Infinite Discovery: Scroll through the \"Featured\" and \"New\" sections of the Lexaloffle BBS without ever leaving the app.\r\n-  One-Tap Library: Found a masterpiece? Download it straight to your personal library to play offline anytime.\r\n\r\nDev Note:\r\nI was initially holding off on this, as I thought I would need zep's permission to use SPLORE and browse PICO-8 cartridges. The method I'm using, though, lets me wrap up web-scraping into a native-like experience, essentially acting as a simple browser on your phone. No need to take proprietary software, yay!",
+                    "downloadURL": "https://github.com/jevonlipsey/pico-ios/releases/download/v1.4/pocket8.ipa",
+                    "size": 14233466,
+                    "buildVersion": null,
+                    "minOSVersion": null
+                },
+                {
+                    "version": "1.3",
+                    "date": "2025-12-25T20:15:35Z",
+                    "localizedDescription": "- Critical Fix: D-Pad no longer gets stuck! (Celeste is now playable).\r\n\r\n- Added \"Swap X/O\" toggle in Settings. Suggested by [u/MaxOsirus](https://www.reddit.com/r/pico8/comments/1pvf4ji/comment/nvvpo7n/?utm_source=share&utm_medium=web3x&utm_name=web3xcss&utm_term=1&utm_content=share_button)\r\n\r\n- Added AltStore/SideStore Source support. Sideloaded app will auto-update when new builds come out!",
+                    "downloadURL": "https://github.com/jevonlipsey/pico-ios/releases/download/v1.3/pocket8.ipa",
+                    "size": 14226069,
+                    "buildVersion": null,
+                    "minOSVersion": null
+                },
+                {
+                    "version": "1.2",
+                    "date": "2025-12-25T14:13:14Z",
+                    "localizedDescription": "Grinding small bug fixes I notice while Christmas is still hot.\r\n\r\nThis update focuses on game feel  and precision.\r\n\r\n### Precision Control Overhaul\r\n* **Input Hysteresis:** Implemented a dual-threshold system for the D-pad. Inputs are now sticky and wont unpress from a thumb slip.\r\n* **True 8-Way Support:** Switched to axis-independent logic. You can now reliably hold diagonals for tight movement.\r\n* **Deadzone Tuning:** Optimized the deadzone (10px) to prevent jitter.\r\n\r\n### UI Polish\r\n* **\"Jiggle Mode\":** can now **Long-Press** any cartridge to enter \"Wiggle Mode\" for deletion, matching native iOS behavior.\r\n* **Library Sorting:** Fixed the \"Recently Played\" sort order. Games now correctly bump to the top of the list when launched.\r\n* **Visual Feedback:** The virtual controller now visually highlights multiple directions simultaneously to match your input state.\r\n\r\n### Installation\r\nDownload `pocket8.ipa` below and install via **AltStore**, **SideStore**, or **Sideloadly**.\r\n\r\nMerry Christmas again everyone!",
+                    "downloadURL": "https://github.com/jevonlipsey/pico-ios/releases/download/v1.2/pocket8.ipa",
+                    "size": 14225560,
+                    "buildVersion": null,
+                    "minOSVersion": null
+                },
+                {
+                    "version": "1.1",
+                    "date": "2025-12-25T13:34:37Z",
+                    "localizedDescription": "Added:\r\n- 8 way touch support for tight controls in games like Celeste\r\n- Hold to wiggle to replicate native iOS\r\n\r\nMerry fuggin christmas!",
+                    "downloadURL": "https://github.com/jevonlipsey/pico-ios/releases/download/v1.1/pocket8.ipa",
+                    "size": 14224917,
+                    "buildVersion": null,
+                    "minOSVersion": null
+                },
+                {
+                    "version": "1.0",
+                    "date": "2025-12-25T13:05:41Z",
+                    "localizedDescription": "v1.0 is here, let me know what you guys think! Sideload via Alt Store, Side Store, or Sideloadly.",
+                    "downloadURL": "https://github.com/jevonlipsey/pico-ios/releases/download/v1.0/pocket8.ipa",
+                    "size": 14225314,
+                    "buildVersion": null,
+                    "minOSVersion": null
+                },
+                {
+                    "version": "1.6.2",
+                    "date": "2026-01-22T23:33:34Z",
+                    "localizedDescription": "- fixed BBS button not opening on iOS\r\n- fixed scopedstorage for BBS games on Android",
+                    "downloadURL": "https://github.com/jevonlipsey/pico-ios/releases/download/v1.6.2/pocket8.ipa",
+                    "size": 19479747
+                },
+                {
+                    "version": "1.6.1",
+                    "date": "2026-01-22T02:52:25Z",
+                    "localizedDescription": "# Release Notes: v1.6.1\r\n\r\n<p align=\"center\">\r\n  <img\r\n    width=\"256\"\r\n    height=\"256\"\r\n    alt=\"icon\"\r\n    src=\"https://github.com/user-attachments/assets/dc4871de-e270-44f6-9a7d-97c92b666e9e\"\r\n  />\r\n</p>\r\n\r\n\r\n## What's New\r\n\r\n- controller support tested and working on both platforms for gameplay, test out the app on your android handhelds now!\r\n- fixed rescan library on every home page visit\r\n- added manual rescan library to settings (try this if 1.6 messed with your library)\r\n- added pull from top to refresh in library. \r\n- File transparency: All app files will be stored in 'Documents/Pocket8' for Android and 'On My iPhone > Pocket8' for iOS.\r\n- (android) added import existing folder for those with existing game libraries. this indexes the game locations from your external folders to the app's library.\r\n- added file/library cleaning settings: clear external games, factory reset library.\r\n- fixes to controller support on home page- should be fully navigable with controller.\r\n- css optimizations for dpad, attempting to address issue #16 but still need feedback for those on older iOS hardware.\r\n- visual branding updates to align with PICO-8 licensing and aesthetics\r\n- in-player: REMOVED home button, as SELECT button serves the same purpose\r\n- updated build number for accuracy (10) and signed the android apk\r\n\r\n## Known Issues & Future Plans:\r\n\r\nthese are high priority issues that im working on asap.\r\n\r\n- further improving controller latency - it works decently for most games, but youre not gonna be performing pixel perfect frame dashes in celeste just yet. theres some web engine limitations with this that i'm still experimenting against.\r\n- i've only confirmed working Xbox/Dualsense/Gamesir controllers. Nintendo layouts are a bit funky still, I believe. \r\n- want to implement drag and hold to paste p8.png images straight to library and, in general, easier ways to get from finding a cart -> playing.\r\n- filesystem is a bit hacky still as i'm new to scoped storage on the android side, putting everything in Documents/Pocket8 aims to bring the most transparency as possible, but im still working on it!\r\n- much more :o check issues!\r\n\r\n\r\n## Dev Note:\r\n\r\nhey guys, apologies for the delayed update. I wanted to get this out ASAP despite the known issues as I feel controller support was a big one that allows for the community to play on a lot more of their devices. this fix aims to add more polish to the layouts across all screen sizes and make the app more snappy before i make the big jump to the official runtime provided by zep on the ios side. theres still some scoped storage complications im dealing with, so please bare with me for that!\r\n\r\ni returned to school last monday for my final semester, so updates will roll out a bit more slowly as im prepping for my grad school interviews and whatnot. i'll still be making continuous updates and aim to make this experience as great as possible. we've just hit over 2k total downloads and im wonderfully grateful to have a community benefit from my work- especially those who take the time to open issues and actually hope to see out the future of pocket8.\r\n\r\nthanks everyone for the support towards this project!!",
+                    "downloadURL": "https://github.com/jevonlipsey/pico-ios/releases/download/v1.6.1/pocket8.ipa",
+                    "size": 19479442
+                },
+                {
+                    "version": "2.0.0",
+                    "date": "2026-12-24T00:19:39Z",
+                    "localizedDescription": "The biggest update yet. Almost everything around the PICO-8 engine has been rebuilt, mostly from your bug reports.\n\n**Start playing**\n- Nine free games to start with, one tap each. They come from the BBS, shared by their authors under CC BY-NC-SA 4.0\n- Hold the app icon to continue one of your last games\n\n**Play**\n- Multicart games work: import all the carts or just the zip\n- Carts that got stuck or said \"Download failed\" now start\n- Fast forward, CRT screen effects, GIF and screenshot sharing\n- Jump to the next or a random game from the pause menu\n- Mouse, keyboard, copy and paste for carts that use them\n\n**Your controls**\n- Move and resize every touch button, X and O separately\n- Use the menus with a controller\n- Up to 8 players on one device\n\n**Your library**\n- Add carts from Files, Photos, a zip, paste, or drag and drop\n- Folders, better search, real titles and authors\n- Copy a link to any game for shortcuts and launchers\n\n**Your saves**\n- Safer save states, and your old saves still work\n- Back up everything to one file\n\n**Brand new**\n- Play together with iPhones and iPads nearby\n- Keep games and saves in sync through iCloud Drive\n\nThese two are fresh, so please [open an issue](https://github.com/jevonlipsey/pico-ios/issues) if anything acts up.\n\nPlus a sharper picture in landscape, a cleaner look, a much smaller download and lots of fixes. Thanks for all the reports and ideas!\n\n**Installing**\n- **App Store:** the [2.0 update](https://apps.apple.com/us/app/pocket8/id6758171942) shows up there once Apple has approved it.\n- **Sideloading:** open `pocket8.ipa` below with AltStore, SideStore or Sideloadly. It is not signed, those tools do that for you. Needs iOS 15 or later.\n- **Android:** this release is iOS only.\n",
+                    "downloadURL": "https://github.com/jevonlipsey/pico-ios/releases/download/v2.0.0/pocket8.ipa",
+                    "size": 4912862
+                }
+            ],
+            "appPermissions": {
+                "entitlements": [],
+                "privacy": {}
+            },
+            "patreon": {}
+        },
+        {
             "name": "Thunder for Lemmy",
             "bundleIdentifier": "com.hjiangsu.thunder",
             "marketplaceID": "",
@@ -16006,119 +16126,6 @@
                     "localizedDescription": "\n- Improvement of add source to skip duplicate urls instead of cancelling the import.",
                     "downloadURL": "https://github.com/asrma7/LiveContainer-installer/releases/download/v1.2.2/LcInstaller.ipa",
                     "size": 8292824
-                }
-            ],
-            "appPermissions": {
-                "entitlements": [],
-                "privacy": {}
-            },
-            "patreon": {}
-        },
-        {
-            "name": "Pocket8",
-            "bundleIdentifier": "com.jevon.pocket8",
-            "marketplaceID": "",
-            "developerName": "jevonlipsey",
-            "subtitle": "A Native PICO-8 Emulator for iOS.",
-            "localizedDescription": "Pocket8\nA native PICO-8 emulator for iOS that bridges the gap between web flexibility and native filesystem access!\n\nFeatures:\n- Native Persistence: Implements a custom \"Handoff & Sync\" protocol ensuring 100% save-state integrity across app restarts.\n- Quick Save & Load: The only PICO-8 experience with instant save states. Freeze time and resume anywhere, across devices.\n\n- Adaptive Controls: Custom Gameboy-esque controls with beautiful haptics. Emulator works in portrait and landscape modes.\n- Smart Library: Automatically extracts cartridge labels and metadata, presenting your collection in a polished grid.\n\nProject Status:\nThis is a solo dev project designed to push the limits of WebAssembly-to-Native bridging. While an App Store release is a future possibility that I'm gunning for, the current priority is maintaining an uncompromised, open-source experience for the PICO-8 community.\n\nHow to Get Games\nPocket8 uses standard PICO-8 cartridges\n1.  Visit the BBS**: Go to https://www.lexaloffle.com/bbs/ or https://itch.io/games/tag-pico-8\n2.  Look for the Cart: You need the cartridge file, not a zip or exe. Look for the little square image that looks like the game cover.\n3.  Save It:\n    - Desktop: Right-click the small \"Cart\" icon -> \"Save Image As\".\n    - iOS: Tap and hold the cart image -> \"Save to Files\".\n4.  Import: In Pocket8, tap the `+` icon and select your saved `.p8.png` file.\n\nPro Tip: If you see a file named `thumb.png` or `cover.png ...`, that's usually just a picture. You specifically need the file that often ends in `.p8.png` and looks like a game cartridge.",
-            "iconURL": "https://raw.githubusercontent.com/jevonlipsey/pico-ios/main/ios/App/App/Assets.xcassets/AppIcon.appiconset/1024.png",
-            "tintColor": "#8e2de2",
-            "category": "entertainment",
-            "screenshots": [
-                "https://github.com/jevonlipsey/pico-ios/raw/main/assets/quickload.gif",
-                {
-                    "imageURL": "https://github.com/jevonlipsey/pico-ios/raw/main/assets/xzero-joystick.gif",
-                    "width": 1561,
-                    "height": 720
-                },
-                "https://github.com/jevonlipsey/pico-ios/raw/main/assets/libscroll-new.gif"
-            ],
-            "versions": [
-                {
-                    "version": "1.5",
-                    "date": "2025-12-30T07:37:04Z",
-                    "localizedDescription": "One of my biggest updates so far. Pocket8 is now officially running on Android!\r\n\r\n**New Features:**\r\n- **Android Support:** There was a huge demand for this. I'm listening! I don't have an Android device to test on currently, so please leave feedback.\r\n- **Multicart Support:** .p8.png Multi-Cart titles are now supported. **Note: .p8 Multi-Cart titles are not.** The current engine is a web-build, and does not usually support .p8 files or multicart titles at all. However, games that use absolute file names when loading carts in their code work fine. An example of a working multicart game is [Golf Monday](https://johanpeitz.itch.io/golf-monday).\r\n- **Library Management:** You can now rename and favorite your carts. Long-press to organize your collection.\r\n\r\n<p align=\"center\">\r\n  <img src=\"https://raw.githubusercontent.com/jevonlipsey/pico-ios/main/assets/pocket8v1.5-demo.gif\" width=\"80%\" alt=\"demo-gif\" />\r\n</p>\r\n\r\n**Coming Soon:**\r\n- **Official integration is in the works!** I've been in touch with Zep, and we are collaborating towards making Pocket8 the official playing experience on iOS and mobile. Stay tuned.\r\n- Gamepad support + fullscreen mode, for Android handhelds specifically.\r\n- Check the Github issues for more small things I plan on adding.",
-                    "downloadURL": "https://github.com/jevonlipsey/pico-ios/releases/download/v1.5/pocket8.ipa",
-                    "size": 5281979,
-                    "buildVersion": null,
-                    "minOSVersion": null
-                },
-                {
-                    "version": ".1.4.2",
-                    "date": "2025-12-27T11:30:02Z",
-                    "localizedDescription": "- added virtual joystick option in settings if you dont want to use the dpad\r\n- autosave every 10 minutes, added multiple manual saves support\r\n- more ui polish",
-                    "downloadURL": "https://github.com/jevonlipsey/pico-ios/releases/download/v.1.4.2/pocket8.ipa",
-                    "size": 14236112,
-                    "buildVersion": null,
-                    "minOSVersion": null
-                },
-                {
-                    "version": "1.4.1",
-                    "date": "2025-12-27T09:06:44Z",
-                    "localizedDescription": "Dpad corrections and optimizations.\r\n\r\n- Fixed cardinal directions being difficult to input. Diagonals were too easy, this has been eased.\r\n- Asymmetric ergonomics - up-left diagonal is easier to hit, its area has been widened to support natural motion of the thumb.\r\n- \"Finger Rolling' support added, as to push the face buttons without having to lift first. Suggested by u/Ruvalolowa.\r\n- Auto-save on pause/exit\r\n- blurs on buttons weren't on their own GPU layers, this has been fixed for a big performance increase.\r\n- input mapping was creating massive garbage, this has been fixed.\r\n- implemented silent-buffer to keep the iOS audio thread awake, greatly improving audio latency\r\n\r\nEnjoy!\r\n",
-                    "downloadURL": "https://github.com/jevonlipsey/pico-ios/releases/download/v1.4.1/pocket8.ipa",
-                    "size": 14234978,
-                    "buildVersion": null,
-                    "minOSVersion": null
-                },
-                {
-                    "version": "1.4",
-                    "date": "2025-12-26T09:50:34Z",
-                    "localizedDescription": "v1.4 adds native BBS Explorer, making it easy to discover and enjoy thousands of community-made indie games for free.\r\n\r\nFeatures:\r\n\r\n- Infinite Discovery: Scroll through the \"Featured\" and \"New\" sections of the Lexaloffle BBS without ever leaving the app.\r\n-  One-Tap Library: Found a masterpiece? Download it straight to your personal library to play offline anytime.\r\n\r\nDev Note:\r\nI was initially holding off on this, as I thought I would need zep's permission to use SPLORE and browse PICO-8 cartridges. The method I'm using, though, lets me wrap up web-scraping into a native-like experience, essentially acting as a simple browser on your phone. No need to take proprietary software, yay!",
-                    "downloadURL": "https://github.com/jevonlipsey/pico-ios/releases/download/v1.4/pocket8.ipa",
-                    "size": 14233466,
-                    "buildVersion": null,
-                    "minOSVersion": null
-                },
-                {
-                    "version": "1.3",
-                    "date": "2025-12-25T20:15:35Z",
-                    "localizedDescription": "- Critical Fix: D-Pad no longer gets stuck! (Celeste is now playable).\r\n\r\n- Added \"Swap X/O\" toggle in Settings. Suggested by [u/MaxOsirus](https://www.reddit.com/r/pico8/comments/1pvf4ji/comment/nvvpo7n/?utm_source=share&utm_medium=web3x&utm_name=web3xcss&utm_term=1&utm_content=share_button)\r\n\r\n- Added AltStore/SideStore Source support. Sideloaded app will auto-update when new builds come out!",
-                    "downloadURL": "https://github.com/jevonlipsey/pico-ios/releases/download/v1.3/pocket8.ipa",
-                    "size": 14226069,
-                    "buildVersion": null,
-                    "minOSVersion": null
-                },
-                {
-                    "version": "1.2",
-                    "date": "2025-12-25T14:13:14Z",
-                    "localizedDescription": "Grinding small bug fixes I notice while Christmas is still hot.\r\n\r\nThis update focuses on game feel  and precision.\r\n\r\n### Precision Control Overhaul\r\n* **Input Hysteresis:** Implemented a dual-threshold system for the D-pad. Inputs are now sticky and wont unpress from a thumb slip.\r\n* **True 8-Way Support:** Switched to axis-independent logic. You can now reliably hold diagonals for tight movement.\r\n* **Deadzone Tuning:** Optimized the deadzone (10px) to prevent jitter.\r\n\r\n### UI Polish\r\n* **\"Jiggle Mode\":** can now **Long-Press** any cartridge to enter \"Wiggle Mode\" for deletion, matching native iOS behavior.\r\n* **Library Sorting:** Fixed the \"Recently Played\" sort order. Games now correctly bump to the top of the list when launched.\r\n* **Visual Feedback:** The virtual controller now visually highlights multiple directions simultaneously to match your input state.\r\n\r\n### Installation\r\nDownload `pocket8.ipa` below and install via **AltStore**, **SideStore**, or **Sideloadly**.\r\n\r\nMerry Christmas again everyone!",
-                    "downloadURL": "https://github.com/jevonlipsey/pico-ios/releases/download/v1.2/pocket8.ipa",
-                    "size": 14225560,
-                    "buildVersion": null,
-                    "minOSVersion": null
-                },
-                {
-                    "version": "1.1",
-                    "date": "2025-12-25T13:34:37Z",
-                    "localizedDescription": "Added:\r\n- 8 way touch support for tight controls in games like Celeste\r\n- Hold to wiggle to replicate native iOS\r\n\r\nMerry fuggin christmas!",
-                    "downloadURL": "https://github.com/jevonlipsey/pico-ios/releases/download/v1.1/pocket8.ipa",
-                    "size": 14224917,
-                    "buildVersion": null,
-                    "minOSVersion": null
-                },
-                {
-                    "version": "1.0",
-                    "date": "2025-12-25T13:05:41Z",
-                    "localizedDescription": "v1.0 is here, let me know what you guys think! Sideload via Alt Store, Side Store, or Sideloadly.",
-                    "downloadURL": "https://github.com/jevonlipsey/pico-ios/releases/download/v1.0/pocket8.ipa",
-                    "size": 14225314,
-                    "buildVersion": null,
-                    "minOSVersion": null
-                },
-                {
-                    "version": "1.6.2",
-                    "date": "2026-01-22T23:33:34Z",
-                    "localizedDescription": "- fixed BBS button not opening on iOS\r\n- fixed scopedstorage for BBS games on Android",
-                    "downloadURL": "https://github.com/jevonlipsey/pico-ios/releases/download/v1.6.2/pocket8.ipa",
-                    "size": 19479747
-                },
-                {
-                    "version": "1.6.1",
-                    "date": "2026-01-22T02:52:25Z",
-                    "localizedDescription": "# Release Notes: v1.6.1\r\n\r\n<p align=\"center\">\r\n  <img\r\n    width=\"256\"\r\n    height=\"256\"\r\n    alt=\"icon\"\r\n    src=\"https://github.com/user-attachments/assets/dc4871de-e270-44f6-9a7d-97c92b666e9e\"\r\n  />\r\n</p>\r\n\r\n\r\n## What's New\r\n\r\n- controller support tested and working on both platforms for gameplay, test out the app on your android handhelds now!\r\n- fixed rescan library on every home page visit\r\n- added manual rescan library to settings (try this if 1.6 messed with your library)\r\n- added pull from top to refresh in library. \r\n- File transparency: All app files will be stored in 'Documents/Pocket8' for Android and 'On My iPhone > Pocket8' for iOS.\r\n- (android) added import existing folder for those with existing game libraries. this indexes the game locations from your external folders to the app's library.\r\n- added file/library cleaning settings: clear external games, factory reset library.\r\n- fixes to controller support on home page- should be fully navigable with controller.\r\n- css optimizations for dpad, attempting to address issue #16 but still need feedback for those on older iOS hardware.\r\n- visual branding updates to align with PICO-8 licensing and aesthetics\r\n- in-player: REMOVED home button, as SELECT button serves the same purpose\r\n- updated build number for accuracy (10) and signed the android apk\r\n\r\n## Known Issues & Future Plans:\r\n\r\nthese are high priority issues that im working on asap.\r\n\r\n- further improving controller latency - it works decently for most games, but youre not gonna be performing pixel perfect frame dashes in celeste just yet. theres some web engine limitations with this that i'm still experimenting against.\r\n- i've only confirmed working Xbox/Dualsense/Gamesir controllers. Nintendo layouts are a bit funky still, I believe. \r\n- want to implement drag and hold to paste p8.png images straight to library and, in general, easier ways to get from finding a cart -> playing.\r\n- filesystem is a bit hacky still as i'm new to scoped storage on the android side, putting everything in Documents/Pocket8 aims to bring the most transparency as possible, but im still working on it!\r\n- much more :o check issues!\r\n\r\n\r\n## Dev Note:\r\n\r\nhey guys, apologies for the delayed update. I wanted to get this out ASAP despite the known issues as I feel controller support was a big one that allows for the community to play on a lot more of their devices. this fix aims to add more polish to the layouts across all screen sizes and make the app more snappy before i make the big jump to the official runtime provided by zep on the ios side. theres still some scoped storage complications im dealing with, so please bare with me for that!\r\n\r\ni returned to school last monday for my final semester, so updates will roll out a bit more slowly as im prepping for my grad school interviews and whatnot. i'll still be making continuous updates and aim to make this experience as great as possible. we've just hit over 2k total downloads and im wonderfully grateful to have a community benefit from my work- especially those who take the time to open issues and actually hope to see out the future of pocket8.\r\n\r\nthanks everyone for the support towards this project!!",
-                    "downloadURL": "https://github.com/jevonlipsey/pico-ios/releases/download/v1.6.1/pocket8.ipa",
-                    "size": 19479442
                 }
             ],
             "appPermissions": {
